@@ -1,0 +1,1332 @@
+[
+ {
+  "id": "early-research-order",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Quick_start_guide"
+  ],
+  "de": {
+   "title": "Der schnelle Start: Reihenfolge bis zur ersten Automatisierung",
+   "when": "Du weißt am Anfang nicht, was du zuerst bauen sollst, und stellst zu lange alles von Hand her.",
+   "steps": [
+    "Stelle den Befeuerten Erzförderer auf Eisenerz und den Schmelzofen direkt an seinen Ausgabepfeil. Beide brauchen Holz oder Kohle. Baue weitere solche Paare, bis du etwa 4 für Eisen und 2 für Kupfer hast.",
+    "Lass 50 Eisenplatten und 10 Kupferplatten schmelzen. Das schaltet Dampfenergie und Elektronik frei, ganz ohne Labor.",
+    "Baue 1 Labor (36 Eisenplatten, 15 Kupferplatten). Das schaltet das Wissenschaftspaket für Automatisierung frei. Stelle 1 Pumpwerk ans Wasser, schließe 1 Heizkessel mit Kohle und 1 Dampfmaschine an und verbinde das Labor mit Kleinen Strommasten.",
+    "Stelle 10 rote Wissenschaftspakete von Hand her (2 Rechtsklicks, jeder macht 5) und erforsche Automatisierung. Danach Elektrische Erzförderer (25 Pakete) und Logistik (20 Pakete).",
+    "Erforsche Stahlverarbeitung (50 Pakete) und schmelze 50 Stahlträger aus 250 Eisenplatten. Dadurch bekommst du Stahlwerkzeuge ohne weitere Pakete."
+   ],
+   "why": "Mehrere frühe Technologien werden durch Herstellen statt durch Forschung ausgelöst. Eine Dampfmaschine liefert 900 kW, ein Labor braucht nur 60 kW. Stahlwerkzeuge verdoppeln dein Abbautempo, und ein Elektrischer Erzförderer schafft 0,5 statt 0,25 Erz pro Sekunde."
+  },
+  "en": {
+   "title": "The fast start: order up to your first automation",
+   "when": "You do not know what to build first and spend too long crafting everything by hand.",
+   "steps": [
+    "Place the burner mining drill on iron ore with the stone furnace right at its output arrow. Both need wood or coal. Build more such pairs until you have about 4 for iron and 2 for copper.",
+    "Smelt 50 iron plates and 10 copper plates. This unlocks Steam power and Electronics without any lab.",
+    "Craft 1 lab (36 iron plates, 15 copper plates). This unlocks the automation science pack. Place 1 offshore pump at the water, connect 1 boiler with coal and 1 steam engine, and link the lab with small electric poles.",
+    "Hand-craft 10 red science packs (2 right clicks, each makes 5) and research Automation. Then research Electric mining drill (25 packs) and Logistics (20 packs).",
+    "Research Steel processing (50 packs) and smelt 50 steel plates from 250 iron plates. That gives you Steel axe without any further packs."
+   ],
+   "why": "Several early technologies are triggered by producing items instead of by research. One steam engine gives 900 kW while a lab needs only 60 kW. Steel axe doubles your mining speed, and an electric mining drill mines 0.5 instead of 0.25 ore per second."
+  }
+ },
+ {
+  "id": "self-feeding-coal-drills",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Burner_mining_drill",
+   "https://wiki.factorio.com/Tutorial:Quick_start_guide"
+  ],
+  "de": {
+   "title": "Kohle, die sich selbst abbaut",
+   "when": "Am Anfang geht dir ständig die Kohle aus und du hackst sie von Hand.",
+   "steps": [
+    "Baue 2 Befeuerte Erzförderer (je 9 Eisenplatten und 5 Stein).",
+    "Setze beide ohne Lücke nebeneinander auf Kohle, sodass ihre Ausgabepfeile aufeinander zeigen. R dreht sie vor dem Platzieren.",
+    "Lege in einen der beiden 1 Kohle. Er füttert den anderen, und ab dann laufen beide von allein.",
+    "Hole die Kohle alle paar Minuten ab: Hand leeren (Q), dann Strg + Rechtsklick über beide Förderer ziehen. Das nimmt nur die Hälfte, so bleibt immer Brennstoff drin.",
+    "Baue 2 bis 3 weitere Paare daneben, bis es für alle Schmelzöfen reicht."
+   ],
+   "why": "Ein Förderer baut 15 Kohle pro Minute ab und verbrennt davon nur 2,25. Ein Paar liefert also rund 25 Kohle pro Minute, bis beide nach etwa 4 Minuten mit je 50 Kohle voll sind und pausieren."
+  },
+  "en": {
+   "title": "Coal that mines itself",
+   "when": "Early on you keep running out of coal and mine it by hand.",
+   "steps": [
+    "Craft 2 burner mining drills (9 iron plates and 5 stone each).",
+    "Place them next to each other on coal without a gap, so their output arrows point at each other. R rotates them before placing.",
+    "Put 1 coal into one of them. It feeds the other one, and from then on both keep running on their own.",
+    "Collect the coal every few minutes: clear your hand (Q), then drag Ctrl + right click across both drills. That takes only half, so there is always fuel left inside.",
+    "Add 2 or 3 more pairs next to them until it is enough for all your stone furnaces."
+   ],
+   "why": "One drill mines 15 coal per minute and burns only 2.25 of it. A pair therefore yields about 25 coal per minute until both are full with 50 coal each after about 4 minutes and pause."
+  }
+ },
+ {
+  "id": "fast-transfer-drag",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Keyboard_shortcuts",
+   "https://wiki.factorio.com/Controls"
+  ],
+  "de": {
+   "title": "Maschinen im Vorbeigehen füllen und leeren",
+   "when": "Du öffnest jeden Schmelzofen einzeln, um Kohle oder Erz einzulegen und Platten herauszuholen.",
+   "steps": [
+    "Leeren: Hand leer machen (Q), dann Strg + Linksklick halten und über alle Öfen ziehen. Die fertigen Platten landen in deinem Inventar.",
+    "Füllen: Erz oder Kohle in die Hand nehmen, Strg + Linksklick halten und über die Öfen ziehen.",
+    "Sparsam füllen: Nimm Strg + Rechtsklick. Jeder Ofen bekommt dann nur die Hälfte von dem, was noch in deiner Hand ist. Bei 50 Kohle sind das 25, dann rund 12, dann rund 6.",
+    "Genau gleich verteilen: Halte die Taste für „Gegenstand ablegen“ (Standard Z, auf deutscher Tastatur die Taste mit der Aufschrift Y) und fahre über die Maschinen. Jede bekommt genau 1 Stück. Für mehr fährst du noch einmal darüber.",
+    "In offenen Kisten: Umschalt + Linksklick verschiebt einen Stapel, Strg + Linksklick alle Stapel dieser Sorte. Strg + Linksklick auf einen leeren Platz verschiebt alles. Mit Rechtsklick statt Linksklick wird es jeweils die Hälfte."
+   ],
+   "why": "Das Verschieben wirkt auf jedes Objekt unter der Maus, solange du die Taste hältst. Mit Linksklick kann der ganze Stapel von 50 Kohle im ersten Ofen landen, deshalb sind halbe Mengen oder Einzelstücke am Anfang oft besser."
+  },
+  "en": {
+   "title": "Fill and empty machines while walking past",
+   "when": "You open every stone furnace one by one to add coal or ore and to take out plates.",
+   "steps": [
+    "Empty: clear your hand (Q), then hold Ctrl + left click and drag across all furnaces. Finished plates land in your inventory.",
+    "Fill: take ore or coal in hand, hold Ctrl + left click and drag across the furnaces.",
+    "Fill sparingly: use Ctrl + right click. Each furnace then only gets half of what is still in your hand. With 50 coal that is 25, then about 12, then about 6.",
+    "Spread exactly evenly: hold the \"Drop item\" key (default Z, on a German keyboard the key labelled Y) and sweep over the machines. Each one gets exactly 1 item. Sweep again for more.",
+    "In open chests: Shift + left click moves one stack, Ctrl + left click moves every stack of that item. Ctrl + left click on an empty slot moves everything. Right click instead of left click moves half."
+   ],
+   "why": "The transfer applies to every entity under the cursor while you hold the button. With left click the whole stack of 50 coal can end up in the first furnace, so half amounts or single items are often better early on."
+  }
+ },
+ {
+  "id": "copy-settings-drag",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Keyboard_shortcuts",
+   "https://wiki.factorio.com/Copy_and_paste",
+   "https://wiki.factorio.com/Requester_chest"
+  ],
+  "de": {
+   "title": "Rezepte und Einstellungen mit zwei Klicks kopieren",
+   "when": "Du stellst bei zehn Montagemaschinen zehnmal dasselbe Rezept von Hand ein.",
+   "steps": [
+    "Drücke einmal die linke Alt-Taste. Der Alt-Modus zeigt dir Rezepte, Filter und Kisteninhalte direkt auf den Bauwerken.",
+    "Zeige auf die fertig eingestellte Maschine und drücke Umschalt + Rechtsklick.",
+    "Halte Umschalt + Linksklick und ziehe über alle anderen Maschinen. Alle übernehmen das Rezept. Reiß die Vorlage erst danach ab, sonst klappt das Einfügen nicht.",
+    "Nutze dasselbe für Kistenlimits, Greifarm-Filter, Teilerfließbänder, Lokomotiven (Fahrplan und Farbe) und Zughaltestellen (Name und Farbe).",
+    "Später: Kopiere eine Montagemaschine und füge sie auf einer Anfragekiste ein. Die Kiste fragt dann automatisch die Zutaten an."
+   ],
+   "why": "Einfügen funktioniert auch im Ziehen, und die Anfragekiste bekommt genug Zutaten für 30 Sekunden Produktion dieser Maschine."
+  },
+  "en": {
+   "title": "Copy recipes and settings with two clicks",
+   "when": "You set the same recipe by hand on ten assembling machines.",
+   "steps": [
+    "Press the left Alt key once. Alt-mode shows recipes, filters and chest contents right on the buildings.",
+    "Point at the machine that is already set up and press Shift + right click.",
+    "Hold Shift + left click and drag across all other machines. They all take over the recipe. Only remove the source machine afterwards, otherwise pasting fails.",
+    "Use the same for chest limits, inserter filters, splitters, locomotives (schedule and colour) and train stops (name and colour).",
+    "Later: copy an assembling machine and paste it onto a requester chest. The chest then requests the ingredients on its own."
+   ],
+   "why": "Pasting also works while dragging, and the requester chest is set to enough ingredients for 30 seconds of crafting in that machine."
+  }
+ },
+ {
+  "id": "pipette-quickbar",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Quickbar",
+   "https://wiki.factorio.com/Ghost"
+  ],
+  "de": {
+   "title": "Nie mehr im Inventar suchen: Pipette und Schnellleiste",
+   "when": "Du öffnest ständig das Inventar, um Fließbänder, Greifarme oder Strommasten zu suchen.",
+   "steps": [
+    "Zeige auf ein beliebiges Bauwerk und drücke Q. Du hast den passenden Gegenstand in der Hand. Auf Erz gibt dir Q den schnellsten Erzförderer, den du dabei hast.",
+    "Schnellleiste füllen: Zeige auf ein Bauwerk und drücke die Zifferntaste (1 bis 0) eines leeren Platzes der oberen Leiste. Der Platz merkt sich das Objekt. Das ist ab Werk eingeschaltet (Einstellungen > Benutzeroberfläche > „Schnelles Pipetten-Werkzeug“).",
+    "Gib jeder Leiste ein Thema, zum Beispiel Leiste 1 für Fließbänder und Greifarme, Leiste 2 für Strom und Rohre, Leiste 3 für Blaupausen und Pläne.",
+    "Umschalt + 1 bis Umschalt + 0 legt fest, welche Leiste oben liegt. Mit X tauschst du die sichtbaren Leisten durch. Die mittlere Maustaste leert einen Platz (Mac: Cmd + Rechtsklick).",
+    "Schalte in der Benutzeroberfläche auch „Geister anstatt Objekten platzieren, falls diese nicht verfügbar sind“ ein. Dann gibt dir Q einen Geist, wenn dir der Gegenstand fehlt."
+   ],
+   "why": "Es gibt 10 Leisten mit je 10 Plätzen, also 100 Verknüpfungen mit höchstens zwei Tastendrücken, und sie belegen keinen Inventarplatz. Das Füllen per Zifferntaste gibt es seit 2.1.21."
+  },
+  "en": {
+   "title": "Stop searching the inventory: pipette and quickbar",
+   "when": "You keep opening the inventory to look for belts, inserters or power poles.",
+   "steps": [
+    "Point at any building and press Q. You get the matching item in hand. On ore, Q gives you the fastest mining drill you carry.",
+    "Fill the quickbar: point at a building and press the number key (1 to 0) of an empty slot on the top bar. The slot remembers that item. This is on by default (Settings > Interface > \"Quick pipette\").",
+    "Give each bar a theme, for example bar 1 for belts and inserters, bar 2 for power and pipes, bar 3 for blueprints and planners.",
+    "Shift + 1 to Shift + 0 picks which bar sits on top. X swaps the visible bars. Middle mouse button clears a slot (Mac: Cmd + right click).",
+    "Also turn on \"Pick ghost item if no items are available\" in the interface settings. Q then gives you a ghost when you do not carry the item."
+   ],
+   "why": "There are 10 bars with 10 slots each, so 100 links within two key presses at most, and they use no inventory space. Filling slots by number key exists since 2.1.21."
+  }
+ },
+ {
+  "id": "drag-build-lines",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Keyboard_shortcuts"
+  ],
+  "de": {
+   "title": "Bauen durch Ziehen: das Spiel setzt die Abstände",
+   "when": "Du zählst Felder für Strommasten und Unterirdische Fließbänder ab und setzt jedes Teil einzeln.",
+   "steps": [
+    "Strommasten: Mast in die Hand, Linksklick halten und an den Maschinen entlanglaufen. Das Spiel setzt Masten im größten Abstand und lässt dabei keine Maschine in Reichweite aus.",
+    "Unterirdische Fließbänder und Unterirdische Rohre: Linksklick halten und laufen. Ein- und Ausgänge landen automatisch im größten Abstand.",
+    "Hindernis im Weg: Ziehe ein normales Fließband einfach weiter darüber. Hast du passende Unterirdische Fließbänder dabei, baut das Spiel die Unterquerung selbst.",
+    "Kurven: Drücke beim Ziehen R. Das Fließband biegt sauber ab, ohne dass du loslässt.",
+    "Zu weit gezogen? Halte die Taste und fahre zurück. Die zu viel gebauten Fließbänder verschwinden wieder."
+   ],
+   "why": "Zwischen Ein- und Ausgang passen beim gelben Unterirdischen Fließband 4 Felder, beim roten 6, beim blauen 8 und beim Unterirdischen Rohr 9. Der Kleine Strommast reicht 7,5 Felder, in gerader Linie steht also alle 7 Felder einer."
+  },
+  "en": {
+   "title": "Build by dragging: the game sets the spacing",
+   "when": "You count tiles for poles and underground belts and place every piece on its own.",
+   "steps": [
+    "Poles: take a pole in hand, hold left click and walk along the machines. The game places poles at maximum distance and does not skip any machine in range.",
+    "Underground belts and pipes to ground: hold left click and walk. Entrances and exits are placed at maximum distance automatically.",
+    "Obstacle in the way: keep dragging a normal belt across it. If you carry matching underground belts, the game builds the crossing itself.",
+    "Bends: press R while dragging. The belt turns cleanly without letting go.",
+    "Dragged too far? Keep holding and move back. The extra belts disappear again."
+   ],
+   "why": "The gap between entrance and exit is 4 tiles for the yellow underground belt, 6 for red, 8 for blue and 9 for pipe to ground. A small electric pole reaches 7.5 tiles, so in a straight line you get one every 7 tiles."
+  }
+ },
+ {
+  "id": "ghosts-copy-undo",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Ghost",
+   "https://wiki.factorio.com/Copy_and_paste",
+   "https://wiki.factorio.com/Controls",
+   "https://steamcommunity.com/app/427520/discussions/0/6589424052366025520/",
+   "https://www.factorio.com/blog/post/fff-383",
+   "https://www.factorio.com/blog/post/fff-412",
+   "https://www.factorio.com/blog/post/fff-255"
+  ],
+  "de": {
+   "title": "Mit Geistern planen, kopieren und rückgängig machen",
+   "when": "Du willst eine Anlage erst planen oder eine gute Reihe wiederholen, hast aber noch keine Bauroboter.",
+   "steps": [
+    "Umschalt + Linksklick setzt das Bauwerk in der Hand als Geist. Das kostet kein Material.",
+    "Strg + C und Ziehen kopiert eine fertige Reihe, Strg + V holt sie wieder, Linksklick setzt sie. Umschalt + Mausrad blättert durch ältere Kopien. R dreht, H und V spiegeln.",
+    "Ohne Roboter: Nimm das echte Bauwerk in die Hand und setze es auf den Geist. Es übernimmt Rezept und Einstellungen.",
+    "Ist beim Einfügen etwas im Weg? Umschalt + Linksklick markiert Bäume und Felsen zum Abriss. Strg + Umschalt + Linksklick markiert auch eigene Bauwerke, die im Weg stehen.",
+    "Fehler gemacht? Strg + Z macht ihn rückgängig, Strg + Y stellt ihn wieder her (Mac: Cmd + Z und Cmd + Umschalt + Z)."
+   ],
+   "why": "Die Tastenkürzel gehen von Anfang an, nur die Knöpfe in der Leiste erscheinen erst nach der Forschung Bauroboter. Ohne Roboter erzeugt Rückgängig nur Geister und Abrissmarkierungen, die du selbst abarbeitest."
+  },
+  "en": {
+   "title": "Plan with ghosts, copy and undo",
+   "when": "You want to plan a build first or repeat a good row, but you have no construction robots yet.",
+   "steps": [
+    "Shift + left click places the building in your hand as a ghost. It costs no material.",
+    "Ctrl + C and drag copies a finished row, Ctrl + V brings it back, left click places it. Shift + mouse wheel scrolls through older copies. R rotates, H and V flip.",
+    "Without robots: take the real building in hand and place it on the ghost. It takes over recipe and settings.",
+    "Something in the way when pasting? Shift + left click marks trees and rocks for removal. Ctrl + Shift + left click also marks your own buildings that are in the way.",
+    "Made a mistake? Ctrl + Z undoes it, Ctrl + Y redoes it (Mac: Cmd + Z and Cmd + Shift + Z)."
+   ],
+   "why": "The keyboard shortcuts work from the start, only the toolbar buttons appear after Construction robotics. Without robots, undo only creates ghosts and removal marks that you work off yourself."
+  }
+ },
+ {
+  "id": "upgrade-in-place",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Upgrade_planner",
+   "https://wiki.factorio.com/Controls"
+  ],
+  "de": {
+   "title": "Aufrüsten ohne Abreißen",
+   "when": "Du willst schnellere Fließbänder oder bessere Maschinen und reißt dafür alles ab.",
+   "steps": [
+    "Von Hand: Nimm das bessere Bauwerk in die Hand und baue es direkt über das alte. Bei Fließbändern hältst du Linksklick und ziehst in Laufrichtung darüber.",
+    "Das geht auch quer: Setze ein Teilerfließband auf ein Fließband oder ein Unterirdisches Fließband an beide Enden. Die Fließbänder dazwischen werden automatisch entfernt.",
+    "Mit Baurobotern: Alt + U gibt dir einen leeren Upgradeplan. Ziehe mit Linksklick über den Bereich. Fließbänder, Greifarme, Montagemaschinen und Schmelzöfen steigen eine Stufe auf. Die neuen Teile müssen im Logistiknetz liegen.",
+    "Rechtsklick und Ziehen stuft eine Stufe herunter. Umschalt + Linksklick und Ziehen bricht Aufträge ab.",
+    "Für Module: Lege den Plan ins Inventar, öffne ihn mit Rechtsklick und trage „Von“ und „Zu“ ein. Bleibt „Von“ leer, werden neue Module in freie Plätze eingesetzt."
+   ],
+   "why": "Gleiche Art und gleiche Größe werden direkt ersetzt, Rezept und Inhalt bleiben erhalten. Darum geht Schmelzofen zu Hochofen (beide 2x2), aber nicht Hochofen zu Lichtbogenofen (3x3)."
+  },
+  "en": {
+   "title": "Upgrade without tearing down",
+   "when": "You want faster belts or better machines and tear everything down for it.",
+   "steps": [
+    "By hand: take the better building and place it right on top of the old one. For belts, hold left click and drag along the direction of travel.",
+    "It also works across types: put a splitter on a belt, or an underground belt at both ends. The belts in between are removed automatically.",
+    "With construction robots: Alt + U gives you an empty upgrade planner. Left-drag over the area. Belts, inserters, assembling machines and stone furnaces move up one tier. The new parts must be in the logistic network.",
+    "Right-drag moves things down one tier. Shift + left-drag cancels orders.",
+    "For modules: put the planner in your inventory, open it with right click and fill in \"From\" and \"To\". If \"From\" stays empty, new modules are installed in free slots."
+   ],
+   "why": "Same type and same size get replaced directly while recipe and contents stay. That is why stone furnace to steel furnace works (both 2x2), but steel furnace to electric furnace (3x3) does not."
+  }
+ },
+ {
+  "id": "remote-view-control",
+  "topic": "start",
+  "sources": [
+   "https://www.factorio.com/blog/post/fff-380",
+   "https://www.factorio.com/blog/post/fff-400",
+   "https://wiki.factorio.com/Radar",
+   "https://wiki.factorio.com/Controls"
+  ],
+  "de": {
+   "title": "Die Fabrik von der Karte aus steuern",
+   "when": "Du läufst quer durch die Basis, nur um ein Rezept zu ändern oder eine Maschine zu finden.",
+   "steps": [
+    "Öffne mit Tab (oder M) die Karte und zoome mit dem Mausrad hinein, bis du die Maschinen siehst.",
+    "Klicke eine Maschine an und ändere Rezept, Filter oder Bedingungen wie vor Ort. Gegenstände aus deinem Inventar kannst du dort nicht einlegen.",
+    "Drücke Q auf einem Bauwerk. Du bekommst einen Geist davon und kannst ihn direkt auf der Karte setzen. Bauroboter eines Roboterhangars in Reichweite bauen ihn.",
+    "Nutze die Suche in der Fernansicht. Sie findet, wo etwas hergestellt wird, dazu Rohstoffe, Zughaltestellen und Kartenmarkierungen.",
+    "Merke dir Stellen mit Alt + Rechtsklick als Pinnnadel. Im Mehrspieler zeigt Strg + Alt + Linksklick den anderen einen Ping."
+   ],
+   "why": "Seit 2.0 kannst du fast jedes Objekt aus der Ferne öffnen, solange der Bereich sichtbar ist. Ein Radar (300 kW) zeigt dauerhaft 7x7 Chunks, also 224x224 Felder."
+  },
+  "en": {
+   "title": "Run the factory from the map",
+   "when": "You run across the base just to change a recipe or find a machine.",
+   "steps": [
+    "Open the map with Tab (or M) and zoom in with the mouse wheel until you see the machines.",
+    "Click a machine and change its recipe, filters or conditions as if you were there. You cannot insert items from your inventory that way.",
+    "Press Q on a building. You get a ghost of it and can place it right on the map. Construction robots from a roboport in range build it.",
+    "Use the search in remote view. It finds where something is produced, plus resources, train stops and map tags.",
+    "Remember places with Alt + right click as a pin. In multiplayer, Ctrl + Alt + left click shows the others a ping."
+   ],
+   "why": "Since 2.0 you can open nearly any entity remotely as long as the area is visible. One radar (300 kW) permanently shows 7x7 chunks, which is 224x224 tiles."
+  }
+ },
+ {
+  "id": "personal-roboport-kit",
+  "topic": "start",
+  "sources": [
+   "https://wiki.factorio.com/Personal_roboport",
+   "https://wiki.factorio.com/Deconstruction_planner",
+   "https://wiki.factorio.com/Controls"
+  ],
+  "de": {
+   "title": "Bauroboter im Rucksack",
+   "when": "Du hast große Blaupausen, willst sie aber nicht Stück für Stück von Hand setzen.",
+   "steps": [
+    "Erforsche Modulare Rüstung, Tragbare Solarpanele, Tragbare Akkus, Bauroboter und dann Persönliche Roboterhangare (50 rote, grüne und blaue Pakete).",
+    "Ziehe die Modulare Rüstung an und öffne ihr Ausrüstungsraster mit Rechtsklick. Setze 1 Persönlichen Roboterhangar (2x2) und 1 Tragbaren Akku (1x2) ein. Fülle die restlichen 19 Felder mit Tragbaren Solarpanelen (1x1). Weniger gehen auch, dann lädt es nur langsamer.",
+    "Lege 10 Bauroboter und das Baumaterial in dein Inventar.",
+    "Setze eine Blaupause und bleibe in der Nähe. Die Roboter bauen im Bereich von 30x30 Feldern um dich herum. Alt + F schaltet sie aus und ein.",
+    "Wald roden: Alt + D gibt dir einen Abrissplan. Lege ihn ins Inventar, öffne ihn mit Rechtsklick, wähle „Nur Bäume & Felsen“ und ziehe dann über die Fläche."
+   ],
+   "why": "Das Raster hat 5x5 Felder, und 19 Solarpanele mit je 30 kW liefern tagsüber 570 kW zum Laden. Ein Persönlicher Roboterhangar steuert 10 Roboter, ein zweiter bringt dich auf 20 Roboter und 42x42 Felder."
+  },
+  "en": {
+   "title": "Construction robots in your backpack",
+   "when": "You have large blueprints but do not want to place them piece by piece.",
+   "steps": [
+    "Research Modular armor, Solar panel equipment, Battery equipment, Construction robotics and then Personal roboport (50 red, green and blue packs).",
+    "Put on the modular armor and open its equipment grid with right click. Insert 1 personal roboport (2x2) and 1 personal battery (1x2). Fill the remaining 19 cells with portable solar panels (1x1). Fewer work too, it just charges more slowly.",
+    "Put 10 construction robots and the building material into your inventory.",
+    "Place a blueprint and stay close. The robots build in a 30x30 tile area around you. Alt + F turns them off and on.",
+    "Clear a forest: Alt + D gives you a deconstruction planner. Put it in your inventory, open it with right click, choose \"Trees/rocks only\", then drag over the area."
+   ],
+   "why": "The grid has 5x5 cells, and 19 solar panels at 30 kW each give 570 kW for charging during the day. One personal roboport controls 10 robots, a second one brings you to 20 robots and 42x42 tiles."
+  }
+ },
+ {
+  "id": "two-items-one-belt",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Belt_transport_system",
+   "https://wiki.factorio.com/Transport_belts/Physics"
+  ],
+  "de": {
+   "title": "Zwei Gegenstände auf einem Fließband",
+   "when": "Eine Maschinenreihe braucht zwei Zutaten, zum Beispiel Erz und Kohle, aber du hast nur Platz für ein Fließband.",
+   "steps": [
+    "Baue das Ziel-Fließband nach Norden.",
+    "Führe Gegenstand A von links (Fahrtrichtung Osten) gegen die Seite der ersten Kachel. A liegt jetzt nur auf der linken Fließbandseite.",
+    "Führe Gegenstand B von rechts (Fahrtrichtung Westen) gegen dieselbe Kachel. B liegt jetzt nur auf der rechten Fließbandseite.",
+    "Mündet nur von einer Seite ein Fließband ein, setze südlich der Einmündung noch eine Kachel nach Norden. Ohne sie wird die Einmündung zur Kurve, und die Gegenstände behalten ihre alten Seiten.",
+    "Setze die Greifarme normal daneben. Sie nehmen von beiden Fließbandseiten, was die Maschine braucht."
+   ],
+   "why": "Ein Fließband, das von der Seite einmündet, legt alles auf die nähere Fließbandseite, und jede Seite läuft unabhängig mit halbem Durchsatz (gelb 7,5 pro Sekunde)."
+  },
+  "en": {
+   "title": "Two items on one belt",
+   "when": "A row of machines needs two ingredients, such as ore and coal, but you only have room for one belt.",
+   "steps": [
+    "Build the target belt heading north.",
+    "Run item A from the left (heading east) into the side of its first tile. A now sits only on the left lane.",
+    "Run item B from the right (heading west) into the same tile. B now sits only on the right lane.",
+    "If only one belt joins from the side, add one more north-facing tile south of the junction. Without it the junction turns into a curve and items keep their old lanes.",
+    "Place inserters as usual. They take whatever the machine needs from both lanes."
+   ],
+   "why": "A belt joining from the side puts everything on the nearer lane, and each lane runs independently at half the belt's throughput (yellow: 7.5 per second)."
+  }
+ },
+ {
+  "id": "belt-throughput-numbers",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Transport_belts/Physics",
+   "https://www.factorio.com/blog/post/fff-276"
+  ],
+  "de": {
+   "title": "Die Fließband-Zahlen zum Merken",
+   "when": "Du willst wissen, wie viele Maschinen ein Fließband versorgt und ob du ein zweites brauchst.",
+   "steps": [
+    "Merke dir pro Sekunde: Fließband 15, Schnelles Fließband 30, Express-Fließband 45. Eine Fließbandseite schafft die Hälfte: 7,5 / 15 / 22,5.",
+    "Für ein volles gelbes Fließband Eisenerz, Kupfererz, Kohle oder Stein brauchst du 30 Elektrische Erzförderer (je 0,5 pro Sekunde ohne Bonus). Für Rot 60, für Blau 90.",
+    "Ein volles gelbes Fließband Eisenerz oder Kupfererz versorgt 48 Schmelzöfen oder 24 Hochöfen oder 24 Lichtbogenöfen (ohne Module). Für Rot das Doppelte, für Blau das Dreifache.",
+    "Liegt das Erz nur auf einer Fließbandseite, weil Kohle auf der anderen liegt, halbiere die Zahl der Öfen.",
+    "Prüfe das Ende des Fließbands: Stehen die Gegenstände dicht an dicht, ist genug da. Gibt es Lücken, fehlt Nachschub."
+   ],
+   "why": "Eine volle gerade Kachel trägt 8 Gegenstände, und Gelb bewegt sich mit 1,875 Kacheln pro Sekunde: 8 x 1,875 = 15. Ein Schmelzofen braucht 3,2 Sekunden pro Platte, also 0,3125 Erz pro Sekunde, und 15 / 0,3125 = 48."
+  },
+  "en": {
+   "title": "The belt numbers worth knowing",
+   "when": "You want to know how many machines one belt supports and whether you need a second one.",
+   "steps": [
+    "Remember, per second: Transport belt 15, Fast transport belt 30, Express transport belt 45. One lane carries half: 7.5 / 15 / 22.5.",
+    "A full yellow belt of iron ore, copper ore, coal or stone needs 30 Electric mining drills (0.5 per second each, without bonuses). Red needs 60, blue needs 90.",
+    "A full yellow belt of iron or copper ore feeds 48 Stone furnaces, or 24 Steel furnaces, or 24 Electric furnaces (without modules). Double that for red, triple it for blue.",
+    "If the ore only uses one lane because coal is on the other, halve the number of furnaces.",
+    "Look at the end of the belt: if items stand packed, supply is fine. If there are gaps, supply is short."
+   ],
+   "why": "A full straight tile holds 8 items and yellow moves at 1.875 tiles per second: 8 x 1.875 = 15. A Stone furnace takes 3.2 seconds per plate, so 0.3125 ore per second, and 15 / 0.3125 = 48."
+  }
+ },
+ {
+  "id": "inserters-fill-both-lanes",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Inserters",
+   "https://wiki.factorio.com/Transport_belts/Physics"
+  ],
+  "de": {
+   "title": "Greifarme auf beide Fließbandseiten verteilen",
+   "when": "Deine Ofenreihe oder Montagereihe füllt das Ausgangsband nur halb, und die hinteren Maschinen stauen sich.",
+   "steps": [
+    "Lege das Ausgangsband in die Mitte zwischen zwei Maschinenreihen.",
+    "Lass die Greifarme der linken Reihe von links und die der rechten Reihe von rechts auf das Fließband legen.",
+    "Hast du nur eine Reihe, die mehr als eine Fließbandseite füllt, teile sie in zwei Hälften mit je einem eigenen Ausgangsband. Lass beide von links und von rechts auf dieselbe Kachel eines neuen Fließbands münden.",
+    "Lege möglichst quer ab: Läuft das Fließband in dieselbe oder in die Gegenrichtung des Greifarms, landet alles auf der rechten Fließbandseite."
+   ],
+   "why": "Ein Greifarm legt quer zum Fließband immer auf die entfernte Seite. Eine einzelne Reihe schafft auf Gelb deshalb höchstens 7,5 statt 15 pro Sekunde, das sind 24 Schmelzöfen oder 12 Hochöfen mit Eisen- oder Kupferplatten."
+  },
+  "en": {
+   "title": "Make inserters fill both lanes",
+   "when": "Your furnace or assembler row only fills half of its output belt and the last machines back up.",
+   "steps": [
+    "Put the output belt in the middle between two rows of machines.",
+    "Let the left row's inserters drop from the left and the right row's inserters drop from the right.",
+    "If you only have one row and it fills more than one lane, split it into two halves with one output belt each. Let both join the same tile of a new belt, one from the left and one from the right.",
+    "Drop across the belt where you can: if the belt runs in the same or the opposite direction as the inserter, everything lands on the right lane."
+   ],
+   "why": "An inserter dropping across a belt always uses the far lane. A single row therefore tops out at 7.5 instead of 15 per second on yellow, which is 24 Stone furnaces or 12 Steel furnaces making iron or copper plates."
+  }
+ },
+ {
+  "id": "bus-tap-priority-cascade",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Main_bus",
+   "https://wiki.factorio.com/Belt_transport_system",
+   "https://wiki.factorio.com/Keyboard_bindings"
+  ],
+  "de": {
+   "title": "Volles Fließband vom Hauptbus abzweigen",
+   "when": "Ein einfaches Teilerfließband zweigt nur ein halbes Fließband ab, und danach hat der Bus Lücken.",
+   "steps": [
+    "Der Bus läuft nach Norden. Setze ein Teilerfließband auf das rechte Bus-Fließband, sodass seine rechte Hälfte neben dem Bus liegt. Führe diesen rechten Ausgang nach Osten zur Fabrik.",
+    "Klicke das Teilerfließband an, aktiviere „Bevorzugter Ausgang“ und wähle „Rechts“.",
+    "Setze drei weitere Teilerfließbänder, jeweils eine Kachel weiter nördlich und eine Kachel weiter links, bis zum linken Bus-Fließband.",
+    "Gib auch diesen „Bevorzugter Ausgang: Rechts“. Schneller geht es mit Umschalt+Rechtsklick auf das erste und Umschalt+Linksklick auf die anderen.",
+    "Lass zwischen Gruppen von 4 Fließbändern 2 Kacheln frei, damit unterirdische Fließbänder dort auftauchen können."
+   ],
+   "why": "Die Abzweigung bekommt zuerst alles vom rechten Fließband, und die drei Teilerfließbänder danach rücken die übrigen nach rechts auf. Solange genug nachkommt, ist das rechte Fließband für die nächste Abzweigung wieder voll, und die Lücke wandert nach links."
+  },
+  "en": {
+   "title": "Tap a full belt from the main bus",
+   "when": "A plain splitter only takes half a belt off the bus and leaves gaps in it afterwards.",
+   "steps": [
+    "The bus runs north. Place a splitter on the rightmost bus belt so that its right half sits beside the bus. Lead that right output east to the factory.",
+    "Click the splitter, enable \"Output priority\" and choose \"Right\".",
+    "Place three more splitters, each one tile further north and one tile further left, until you reach the leftmost bus belt.",
+    "Give these \"Output priority: Right\" too. It is quicker to Shift+right-click the first and Shift+left-click the others.",
+    "Leave 2 free tiles between groups of 4 belts so underground belts can surface there."
+   ],
+   "why": "The tap gets everything from the right belt first, and the three splitters after it shift the remaining belts to the right. As long as supply lasts, the right belt is full again for the next tap, and the gap moves to the left."
+  }
+ },
+ {
+  "id": "priority-merge",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Belt_transport_system"
+  ],
+  "de": {
+   "title": "Eine Quelle zuerst verbrauchen",
+   "when": "Zwei Quellen liefern dasselbe, und die zweite soll nur einspringen, wenn die erste nicht reicht.",
+   "steps": [
+    "Führe beide Fließbänder in die zwei Eingänge eines Teilerfließbands und schließe nur einen Ausgang an.",
+    "Klicke das Teilerfließband an, aktiviere „Bevorzugter Eingang“ und wähle die Seite der Hauptquelle. Links und Rechts gelten in Fahrtrichtung.",
+    "Drücke Alt für den Alt-Modus und prüfe, ob der Pfeil auf der Seite der Hauptquelle sitzt.",
+    "Umgekehrt geht es auch: Mit „Bevorzugter Ausgang“ wird ein Abnehmer zuerst voll, und nur der Überschuss läuft weiter."
+   ],
+   "why": "Das Teilerfließband nimmt erst dann vom zweiten Eingang, wenn auf dem bevorzugten eine Lücke kommt, und zwar je Fließbandseite. Liefert die Hauptquelle auf Gelb gleichmäßig 10 pro Sekunde, kommen nur die fehlenden 5 aus der Reserve."
+  },
+  "en": {
+   "title": "Use one source first",
+   "when": "Two sources deliver the same item and the second should only step in when the first falls short.",
+   "steps": [
+    "Run both belts into the two inputs of a splitter and connect only one output.",
+    "Click the splitter, enable \"Input priority\" and pick the side of the main source. Left and right are seen in the direction of travel.",
+    "Press Alt for Alt-mode and check that the arrow sits on the side of the main source.",
+    "It also works in reverse: \"Output priority\" fills one consumer first and only the surplus moves on."
+   ],
+   "why": "The splitter only takes from the second input when a gap appears on the preferred one, separately for each lane. If the main source evenly delivers 10 per second on yellow, only the missing 5 come from the backup."
+  }
+ },
+ {
+  "id": "splitter-filter",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Belt_transport_system"
+  ],
+  "de": {
+   "title": "Gegenstände mit Filter aussortieren",
+   "when": "Auf deinem Fließband liegen zwei Sorten gemischt, oder ein falscher Gegenstand blockiert alles.",
+   "steps": [
+    "Setze ein Teilerfließband in das gemischte Fließband.",
+    "Klicke es an, aktiviere „Bevorzugter Ausgang“ und wähle die Seite, auf der der Gegenstand herauskommen soll.",
+    "Wähle im Filterfeld den Gegenstand, der raus soll.",
+    "Führe diesen Ausgang weg. Für falsche Gegenstände reicht ein kurzes Fließband mit Greifarm und Kiste.",
+    "Leere die Kiste rechtzeitig, sonst staut sich der gefilterte Gegenstand zurück und blockiert das Fließband."
+   ],
+   "why": "Mit Filter geht der gewählte Gegenstand nur zu einem Ausgang und alles andere nur zum anderen. Das Teilerfließband braucht dafür keinen Strom und bremst nicht, solange es dieselbe Stufe wie das Fließband hat."
+  },
+  "en": {
+   "title": "Sort items out with a filter",
+   "when": "Two item types are mixed on your belt, or a wrong item is blocking everything.",
+   "steps": [
+    "Place a splitter into the mixed belt.",
+    "Click it, enable \"Output priority\" and choose the side where the item should come out.",
+    "In the filter slot, choose the item you want removed.",
+    "Lead that output away. For stray items, a short belt with an inserter and a chest is enough.",
+    "Empty the chest in time, otherwise the filtered item backs up and blocks the belt."
+   ],
+   "why": "With a filter set, the chosen item goes only to one output and everything else only to the other. The splitter needs no power for this and does not slow the belt as long as it is the same tier."
+  }
+ },
+ {
+  "id": "balancer-2-2-and-4-4",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Balancer_mechanics",
+   "https://forums.factorio.com/61424"
+  ],
+  "de": {
+   "title": "2:2- und 4:4-Balancer",
+   "when": "Mehrere parallele Fließbänder sind ungleich voll, zum Beispiel nach einer Zugentladung oder auf dem Bus.",
+   "steps": [
+    "2:2: Setze ein Teilerfließband quer über beide Fließbänder. Mehr brauchst du nicht.",
+    "4:4: Baue das Muster aus der Zeichnung von unten nach oben. Du brauchst 6 Teilerfließbänder, 4 unterirdische Fließbänder (2 Paare) und 14 Fließbänder, dazu die Zu- und Abläufe.",
+    "Setze bei den unterirdischen Fließbändern zuerst den Eingang, dann den Ausgang. Dazwischen liegen 3 Kacheln, das schafft auch die gelbe Stufe.",
+    "Lass alle Teilerfließbänder ohne Filter und ohne Vorrang, und nimm für alle Teile dieselbe Stufe.",
+    "Mach eine Blaupause daraus. Die zwei Seiten eines Fließbands gleicht dieser Balancer nicht aus."
+   ],
+   "why": "Jeder Ausgang bekommt ein Viertel von jedem Eingang. Die obersten 2 Teilerfließbänder heben den Engpass auf: Ohne sie kommt bei 2 vollen Eingängen und 2 offenen Ausgängen manchmal nur 1 Fließband durch. Im Spiel gemessen: Zwei volle Eingänge (30 pro Sekunde) kommen an zwei offenen Ausgängen ungebremst an."
+  },
+  "en": {
+   "title": "2:2 and 4:4 balancers",
+   "when": "Several parallel belts are filled unevenly, for example after unloading a train or on the bus.",
+   "steps": [
+    "2:2: place one splitter across both belts. That is all you need.",
+    "4:4: build the pattern from the drawing from bottom to top. You need 6 splitters, 4 underground belts (2 pairs) and 14 transport belts, plus the belts leading in and out.",
+    "For the underground belts, place the entrance first, then the exit. There are 3 tiles in between, which even the yellow tier can reach.",
+    "Leave every splitter without filter and without priority, and use the same tier for every part.",
+    "Turn it into a blueprint. This balancer does not even out the two lanes within a belt."
+   ],
+   "why": "Every output receives a quarter of every input. The top 2 splitters remove the bottleneck: without them, 2 full inputs and 2 open outputs can sometimes pass only 1 belt. Measured in the game: two full inputs (30 per second) reach two open outputs without loss."
+  }
+ },
+ {
+  "id": "lane-balancer-3x3",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Balancer_mechanics",
+   "https://wiki.factorio.com/Belt_transport_system"
+  ],
+  "de": {
+   "title": "Fließbandseiten ausgleichen oder sortieren",
+   "when": "Eine Fließbandseite ist voll und die andere fast leer, oder zwei Sorten liegen auf beiden Seiten durcheinander.",
+   "steps": [
+    "Lass das Fließband nach Norden in die rechte Hälfte eines Teilerfließbands laufen. Nimm für alle Teile dieselbe Stufe.",
+    "Linker Ausgang: eine Kachel nach Norden, dann eine Kachel nach Osten. Sie mündet von links in das neue Fließband.",
+    "Rechter Ausgang: eine Kachel nach Osten, eine nach Norden, eine nach Westen. Sie mündet von rechts in dieselbe Kachel.",
+    "Führe das neue Fließband von dieser Kachel nach Norden weiter. Beide Seiten sind jetzt gleich voll.",
+    "Zum Sortieren von genau zwei Sorten: Klicke das Teilerfließband an, aktiviere „Bevorzugter Ausgang: Rechts“ und wähle Sorte A als Filter. A landet rechts, B links."
+   ],
+   "why": "Jeder Ausgang des Teilerfließbands füllt genau eine Fließbandseite. Aus einer vollen gelben Seite mit 7,5 werden zweimal 3,75 pro Sekunde, und ein volles Fließband passt mit 2 x 7,5 = 15 ungebremst durch. Mehr Nachschub entsteht dabei nicht."
+  },
+  "en": {
+   "title": "Balance or sort the two lanes",
+   "when": "One lane is full and the other nearly empty, or two item types are mixed across both lanes.",
+   "steps": [
+    "Run the belt north into the right half of a splitter. Use the same tier for every part.",
+    "Left output: one tile north, then one tile east. It joins the new belt from the left.",
+    "Right output: one tile east, one north, one west. It joins the same tile from the right.",
+    "Continue the new belt north from that tile. Both lanes are now equally full.",
+    "To sort exactly two item types: click the splitter, enable \"Output priority: Right\" and choose item A as the filter. A ends up on the right lane, B on the left."
+   ],
+   "why": "Each splitter output fills exactly one lane. One full yellow lane of 7.5 becomes two times 3.75 per second, and a full belt passes unhindered at 2 x 7.5 = 15. It does not create extra supply."
+  }
+ },
+ {
+  "id": "underground-lane-filter",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Belt_transport_system",
+   "https://wiki.factorio.com/Transport_belts/Physics",
+   "https://forums.factorio.com/viewtopic.php?t=102968"
+  ],
+  "de": {
+   "title": "Fließbandseiten mit unterirdischem Fließband trennen",
+   "when": "Du brauchst nur eine Seite eines Fließbands oder willst beide Seiten auf zwei Fließbänder verteilen, egal was darauf liegt.",
+   "steps": [
+    "Das Fließband läuft nach Norden. Setze quer vor sein Ende einen unterirdischen Eingang nach Westen und direkt daneben im Westen den Ausgang. Klicke beide einzeln an, statt zu ziehen.",
+    "Jetzt kommt nur die rechte Fließbandseite durch. Die linke bleibt an der Haube stehen.",
+    "Brauchst du die linke Seite, baue dasselbe spiegelverkehrt nach Osten.",
+    "Willst du beide Seiten, setze ein Teilerfließband an das Ende. Setze vor den linken Ausgang den Eingang nach Westen und vor den rechten den Eingang nach Osten, jeweils mit Ausgang daneben.",
+    "Lass das Teilerfließband ohne Filter und ohne Vorrang. Links kommt die rechte Fließbandseite heraus, rechts die linke."
+   ],
+   "why": "Ein unterirdisches Fließband nimmt von der Seite nur auf seiner offenen Hälfte etwas an, die Tunnelhälfte blockiert. Das Teilerfließband behandelt beide Seiten unabhängig und schickt alles, was an einem Ausgang blockiert ist, zum anderen."
+  },
+  "en": {
+   "title": "Separate lanes with an underground belt",
+   "when": "You only need one lane of a belt, or want to send its two lanes to two belts, no matter which items are on them.",
+   "steps": [
+    "The belt runs north. Across its end, place an underground entrance facing west and the exit right next to it on the west side. Click each one instead of dragging.",
+    "Now only the right lane gets through. The left lane stops at the hood.",
+    "If you need the left lane, build the same thing mirrored to the east.",
+    "If you want both lanes, put a splitter at the end. Place the west-facing entrance in front of the left output and the east-facing entrance in front of the right output, each with its exit beside it.",
+    "Leave the splitter without filter and without priority. The right lane comes out on the left, the left lane on the right."
+   ],
+   "why": "An underground belt accepts side input only on its open half, while the tunnel half blocks it. The splitter handles both lanes independently and sends whatever is blocked at one output to the other."
+  }
+ },
+ {
+  "id": "belt-weaving",
+  "topic": "belts",
+  "sources": [
+   "https://wiki.factorio.com/Belt_transport_system",
+   "https://wiki.factorio.com/Inserters"
+  ],
+  "de": {
+   "title": "Zwei Fließbänder in einer Reihe verflechten",
+   "when": "Eine Maschine braucht 3 oder 4 Zutaten, aber neben ihr ist nur Platz für eine Fließbandreihe, zum Beispiel wegen Effektverteilern.",
+   "steps": [
+    "Nimm zwei verschiedene Stufen: Unterirdisches Fließband (gelb) und Schnelles unterirdisches Fließband (rot).",
+    "Setze sie in einer Linie in dieser Folge: gelb rein, rot raus, rot rein, gelb raus. Wiederhole das entlang der Maschinen und halte dich an die Zeichnung.",
+    "Belade jede Farbe mit zwei Gegenständen, einen pro Fließbandseite. So liegen bis zu 4 Zutaten in einer Reihe.",
+    "Setze die Greifarme direkt an die Eingänge und Ausgänge, mindestens einen pro Farbe. Auf sehr schnellen Fließbändern greifen sie dort schlechter zu.",
+    "Wende hier keinen Upgradeplan an. Sobald beide Farben dieselbe Stufe haben, verbinden sie sich falsch."
+   ],
+   "why": "Unterirdische Fließbänder verbinden sich nur mit derselben Stufe und ignorieren andere dazwischen. Die Lücke darf bei Gelb 4, bei Rot 6 und bei Blau 8 Kacheln groß sein; hier sind es nur 2."
+  },
+  "en": {
+   "title": "Weave two belts into one row",
+   "when": "A machine needs 3 or 4 ingredients, but there is only room for one belt row beside it, for example because of beacons.",
+   "steps": [
+    "Use two different tiers: Underground belt (yellow) and Fast underground belt (red).",
+    "Place them in one line in this order: yellow in, red out, red in, yellow out. Repeat along the machines and follow the drawing.",
+    "Load each colour with two items, one per lane. That gives up to 4 ingredients in one row.",
+    "Place inserters directly at the entrances and exits, at least one per colour. They grab less reliably there on very fast belts.",
+    "Do not use an upgrade planner here. As soon as both colours are the same tier, they connect wrongly."
+   ],
+   "why": "Underground belts only connect to their own tier and ignore others in between. The gap can be 4 tiles for yellow, 6 for red and 8 for blue; here it is only 2."
+  }
+ },
+ {
+  "id": "circuit-3-2-direct-insertion",
+  "topic": "factory",
+  "fits": [
+   "electronic-circuit"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Inserters",
+   "https://wiki.factorio.com/Electronic_circuit"
+  ],
+  "de": {
+   "title": "3 Kupferkabel-Maschinen direkt in 2 Schaltkreis-Maschinen",
+   "when": "Kupferkabel verstopfen deine Fließbänder, weil jeder Elektronische Schaltkreis 3 Kabel braucht.",
+   "steps": [
+    "Stelle 5 Montagemaschinen 2 in eine Reihe: Kabel, Schaltkreis, Kabel, Schaltkreis, Kabel. Lass dazwischen je 1 Feld frei.",
+    "Setze in die Lücken Schnelle Greifarme, die das Kabel direkt in die Schaltkreis-Maschine heben: je zwei von den äußeren Kabel-Maschinen, je einen von der mittleren zu beiden Seiten.",
+    "Lege oben ein Fließband, eine Seite Eisenplatten, eine Seite Kupferplatten. Jede Maschine nimmt sich mit einem Schnellen Greifarm, was sie braucht.",
+    "Lege unten ein Fließband für die fertigen Schaltkreise.",
+    "Setze in jede Lücke einen Mittelgroßen Strommast. Fehlt einer, steht ein Greifarm ohne Strom da, und du verlierst leicht ein Sechstel."
+   ],
+   "why": "3 Kabel-Maschinen liefern genau die 9 Kabel pro Sekunde, die 2 Schaltkreis-Maschinen verbrauchen. Im Spiel gemessen: 3 Schaltkreise pro Sekunde aus 4,5 Kupfer- und 3 Eisenplatten."
+  },
+  "en": {
+   "title": "3 cable assemblers straight into 2 circuit assemblers",
+   "when": "Copper cable clogs your belts because every electronic circuit needs 3 cables.",
+   "steps": [
+    "Place 5 assembling machines 2 in a row: cable, circuit, cable, circuit, cable. Leave 1 free tile between them.",
+    "Put fast inserters into the gaps that lift the cable straight into the circuit machine: two from each outer cable machine, one from the middle one to either side.",
+    "Lay a belt along the top, one lane iron plates, one lane copper plates. Each machine takes what it needs with a fast inserter.",
+    "Lay a belt along the bottom for the finished circuits.",
+    "Put a medium electric pole into every gap. If one is missing, an inserter stands without power and you easily lose a sixth."
+   ],
+   "why": "3 cable machines make exactly the 9 cables per second that 2 circuit machines use. Measured in the game: 3 circuits per second from 4.5 copper and 3 iron plates."
+  }
+ },
+ {
+  "id": "furnace-column-48",
+  "topic": "factory",
+  "fits": [
+   "stone-furnace",
+   "steel-furnace"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Stone_furnace",
+   "https://wiki.factorio.com/Transport_belts/Physics",
+   "https://wiki.factorio.com/Inserters"
+  ],
+  "de": {
+   "title": "48 Schmelzöfen füllen ein Fließband",
+   "when": "Du willst ein volles gelbes Fließband Platten, weißt aber nicht, wie viele Öfen und welches Band-Layout du brauchst.",
+   "steps": [
+    "Baue zwei Reihen mit je 24 Schmelzöfen. In die Mitte kommt ein gemeinsames Ausgabeband, außen an jede Reihe ein Zufuhrband.",
+    "Belege jedes Zufuhrband gemischt: eine Seite Erz, andere Seite Kohle. Lass dazu das Erz-Band von links und das Kohle-Band von rechts auf die erste Kachel des Zufuhrbands laufen.",
+    "Setze pro Ofen 2 normale Greifarme: einen vom Zufuhrband in den Ofen, einen vom Ofen auf das Ausgabeband.",
+    "Plane für ein volles Band 30 Elektrische Erzförderer auf Erz und rund 1,1 Kohle pro Sekunde ein.",
+    "Später ziehst du Hochöfen direkt über die Schmelzöfen. 48 Hochöfen füllen ein Schnelles Fließband. Dann brauchst du auch schnelle Zufuhrbänder und 60 Erzförderer, aber nicht mehr Kohle."
+   ],
+   "why": "Ein Schmelzofen macht 1 Platte in 3,2 s, also 15 × 3,2 = 48 Öfen; eine Bandseite trägt 7,5 Erz/s und reicht genau für 24 Öfen, und die Greifarme beider Reihen füllen je eine Seite des Ausgabebands."
+  },
+  "en": {
+   "title": "48 stone furnaces fill one belt",
+   "when": "You want a full yellow belt of plates but do not know how many furnaces or which belt layout you need.",
+   "steps": [
+    "Build two rows of 24 stone furnaces each. Put one shared output belt in the middle and one feed belt on the outside of each row.",
+    "Load each feed belt mixed: ore on one lane, coal on the other. To do that, run the ore belt from the left and the coal belt from the right into the first tile of the feed belt.",
+    "Use 2 normal inserters per furnace: one from the feed belt into the furnace, one from the furnace onto the output belt.",
+    "For a full belt plan 30 electric mining drills on ore and about 1.1 coal per second.",
+    "Later drag steel furnaces straight over the stone furnaces. 48 steel furnaces fill a fast transport belt. You then need fast feed belts and 60 drills too, but no extra coal."
+   ],
+   "why": "A stone furnace makes 1 plate in 3.2 s, so 15 × 3.2 = 48 furnaces; one belt lane carries 7.5 ore/s, exactly enough for 24 furnaces, and the inserters of each row fill one lane of the output belt."
+  }
+ },
+ {
+  "id": "four-ingredients-one-side",
+  "topic": "factory",
+  "fits": [
+   "advanced-circuit"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Inserters",
+   "https://wiki.factorio.com/Transport_belts/Physics",
+   "https://wiki.factorio.com/Glossary"
+  ],
+  "de": {
+   "title": "Bis zu 4 Zutaten von einer Seite",
+   "when": "Ein Bauplan braucht 3 oder 4 Zutaten, aber neben der Maschine ist nur an einer Seite Platz für Fließbänder.",
+   "steps": [
+    "Lege zwei Fließbänder direkt nebeneinander. Lass zwischen ihnen und der Maschine genau 1 Kachel frei.",
+    "Setze in diese Reihe einen normalen Greifarm für das nahe Band und daneben einen Langen Greifarm für das ferne Band.",
+    "Zwei Zutaten auf ein Band: Lass zwei Bänder von links und rechts auf seine erste Kachel laufen. Jedes füllt nur die Seite, von der es kommt. Schließe beide an, sonst wird die Kachel zur Kurve und eine Zutat belegt beide Seiten.",
+    "Beispiel Integrierter Schaltkreis: nahes Band mit Elektronischem Schaltkreis und Kunststoffstange, fernes Band mit Kupferkabel.",
+    "Setze den Ausgabe-Greifarm und das Ausgabeband auf die gegenüberliegende Seite. Eine zweite Maschine jenseits des Ausgabebands belegt automatisch dessen andere Seite."
+   ],
+   "why": "Der Lange Greifarm greift und legt 2 Kacheln weit, also über das nahe Band hinweg bis in die Maschine; Greifarme nehmen von beiden Bandseiten, legen aber nur auf die entfernte Seite ab, und jede Seite trägt auf dem gelben Band 7,5 Teile/s."
+  },
+  "en": {
+   "title": "Up to 4 ingredients from one side",
+   "when": "A recipe needs 3 or 4 ingredients, but only one side of the machine has room for belts.",
+   "steps": [
+    "Lay two belts directly next to each other. Leave exactly 1 tile between them and the machine.",
+    "In that row place a normal inserter for the near belt and next to it a long-handed inserter for the far belt.",
+    "Two ingredients on one belt: run two belts from the left and right into its first tile. Each one fills only the lane on its own side. Connect both, otherwise the tile becomes a curve and one ingredient takes both lanes.",
+    "Example advanced circuit: near belt with electronic circuits and plastic bars, far belt with copper cable.",
+    "Put the output inserter and the output belt on the opposite side. A second machine beyond the output belt automatically uses that belt's other lane."
+   ],
+   "why": "The long-handed inserter picks up and drops 2 tiles away, so it reaches over the near belt into the machine; inserters take from both lanes but drop only on the far lane, and each lane of a yellow belt carries 7.5 items/s."
+  }
+ },
+ {
+  "id": "limit-chest-red-x",
+  "topic": "factory",
+  "sources": [
+   "https://wiki.factorio.com/Stack",
+   "https://wiki.factorio.com/Tutorial:Circuit_network_cookbook",
+   "https://wiki.factorio.com/Circuit_network"
+  ],
+  "de": {
+   "title": "Kisten begrenzen: rotes X oder exakte Stückzahl",
+   "when": "Eine Montagemaschine füllt die ganze Kiste und frisst dabei deine Platten auf.",
+   "steps": [
+    "Öffne die Kiste mit Linksklick und klicke auf das rote X am Ende der Inventarplätze. Klicke dann auf den ersten Platz, der gesperrt sein soll. Ab dort sind alle Plätze rot.",
+    "Lass bei Fließbändern 2 Plätze frei (200 Stück), bei Maschinen und Greifarmen 1 Platz (meist 50 Stück).",
+    "Übertrage die Grenze auf andere Kisten: Umschalt + Rechtsklick auf die fertige Kiste, dann Umschalt + Linksklick auf die nächsten.",
+    "Für eine exakte Zahl erforsche Schaltungsnetze. Drücke Alt + R, klicke erst die Kiste an, dann den Greifarm, der sie füllt. Mit Q legst du das Kabel weg.",
+    "Öffne den Greifarm und klicke oben rechts auf das Symbol für das Schaltungsnetz. Aktiviere „Aktiv wenn“ und stelle Gegenstand < Menge ein, zum Beispiel Roboterhangar < 5. Schalte „Greifarmkapazität begrenzen“ ein und setze 1."
+   ],
+   "why": "Greifarme füllen nur freie Plätze, danach stoppt die Maschine von selbst; eine volle Stahlkiste mit 48 Plätzen hätte 4.800 Fließbänder, also 7.200 Eisenplatten, geschluckt. Signalkabel kosten nichts und reichen 9 Kacheln weit."
+  },
+  "en": {
+   "title": "Limit chests: red X or exact count",
+   "when": "An assembling machine fills the whole chest and eats all your plates.",
+   "steps": [
+    "Open the chest with left click and click the red X at the end of the inventory slots. Then click the first slot that should be blocked. Every slot from there on turns red.",
+    "Leave 2 slots open for belts (200 pieces) and 1 slot for machines and inserters (usually 50 pieces).",
+    "Copy the limit to other chests: Shift + right click on the finished chest, then Shift + left click on the next ones.",
+    "For an exact count research the circuit network. Press Alt + R, click the chest first, then the inserter that fills it. Press Q to put the wire away.",
+    "Open the inserter and click the circuit network icon in the top right. Turn on \"Enable if\" and set item < amount, for example roboport < 5. Turn on \"Override hand size\" and set 1."
+   ],
+   "why": "Inserters only fill open slots, then the machine stops by itself; a full steel chest with 48 slots would have swallowed 4,800 belts, which is 7,200 iron plates. Signal wires are free and reach 9 tiles."
+  }
+ },
+ {
+  "id": "mall-chest-chain",
+  "topic": "factory",
+  "fits": [
+   "transport-belt",
+   "underground-belt",
+   "inserter"
+  ],
+  "sources": [],
+  "de": {
+   "title": "Bauteile-Lager: Maschinen über Kisten verketten",
+   "when": "Du baust Fließbänder, Unterirdische Fließbänder und Greifarme ständig von Hand.",
+   "steps": [
+    "Lege ein Fließband mit Eisenplatten auf der einen und Eisenzahnrädern auf der anderen Seite.",
+    "Stelle Maschine A (Fließband) an das Band. Ein Greifarm legt ihre Ware in eine Kiste, begrenzt auf 2 Plätze.",
+    "Setze hinter die Kiste einen weiteren Greifarm, der Fließbänder aus ihr in Maschine B (Unterirdisches Fließband) gibt. B holt sich nur noch Eisenplatten vom Band.",
+    "Gib B eine eigene Kiste mit 1 freiem Platz. Aus beiden Kisten nimmst du dir, was du brauchst.",
+    "Setze das Muster fort: Fließband wird zu Schnellem Fließband, Greifarm zu Langem oder Schnellem Greifarm, Montagemaschine 1 zu 2. Für Greifarme und Maschinen brauchst du zusätzlich Elektronische Schaltkreise auf einem zweiten Band, für Montagemaschine 2 auch 2 Stahlträger pro Stück, zum Beispiel auf dessen anderer Seite."
+   ],
+   "why": "Viele Teile sind Zutat der nächsten Stufe (2 Unterirdische Fließbänder brauchen 5 Fließbänder und 10 Eisenplatten), und die begrenzte Kiste ist zugleich Lager für dich und Puffer für die nächste Maschine."
+  },
+  "en": {
+   "title": "Mall: chain machines through chests",
+   "when": "You keep crafting belts, underground belts and inserters by hand.",
+   "steps": [
+    "Run one belt with iron plates on one lane and iron gear wheels on the other.",
+    "Place machine A (transport belt) next to it. An inserter puts its product into a chest limited to 2 slots.",
+    "Behind the chest add another inserter that moves belts from it into machine B (underground belt). B then takes only iron plates from the belt.",
+    "Give B its own chest with 1 open slot. You grab what you need from both chests.",
+    "Continue the pattern: transport belt becomes fast transport belt, inserter becomes long-handed or fast inserter, assembling machine 1 becomes 2. Inserters and machines also need electronic circuits from a second belt, and assembling machine 2 also needs 2 steel plates each, for example on the other side of that belt."
+   ],
+   "why": "Many parts are an ingredient of the next tier (2 underground belts need 5 belts and 10 iron plates), and the limited chest is both your stock and the buffer for the next machine."
+  }
+ },
+ {
+  "id": "bot-mall-four-clicks",
+  "topic": "factory",
+  "sources": [
+   "https://wiki.factorio.com/Requester_chest",
+   "https://wiki.factorio.com/Circuit_network",
+   "https://forums.factorio.com/viewtopic.php?t=99727"
+  ],
+  "de": {
+   "title": "Roboter-Lager ohne Fließbänder",
+   "when": "Du willst viele verschiedene Bauteile auf Vorrat, aber nicht für jedes ein Band-Layout bauen.",
+   "steps": [
+    "Erforsche Logistiksystem. Baue im Logistikbereich eines Roboterhangars in einer Linie: Anfragekiste, Greifarm, Montagemaschine, Greifarm, Passive Anbieterkiste. Die Zutaten müssen im selben Logistiknetz in Anbieter- oder Lagerkisten liegen.",
+    "Stelle den Bauplan ein. Dann Umschalt + Rechtsklick auf die Montagemaschine und Umschalt + Linksklick auf die Anfragekiste. Die Anfragen stehen damit fest.",
+    "Öffne den Ausgabe-Greifarm, klicke oben rechts auf das Symbol für das Logistiknetz und dann auf „Verbinden“.",
+    "Setze „Aktiv wenn“ auf Gegenstand < Zielmenge, zum Beispiel Schneller Greifarm < 100.",
+    "Kopiere den Block mit Strg + C und füge ihn mit Strg + V daneben ein. Ändere den Bauplan und wiederhole die Schritte 2 und 4."
+   ],
+   "why": "Die Kopie fordert Zutaten für 30 Sekunden Dauerbetrieb an, und die Bedingung zählt den Bestand im ganzen Logistiknetz, also auch abgerissene Teile in Lagerkisten, ganz ohne Kabel."
+  },
+  "en": {
+   "title": "Bot mall without belts",
+   "when": "You want many different parts in stock without building a belt layout for each one.",
+   "steps": [
+    "Research the logistic system. Inside the logistic area of a roboport build in one line: requester chest, inserter, assembling machine, inserter, passive provider chest. The ingredients must lie in provider or storage chests of the same logistic network.",
+    "Set the recipe. Then Shift + right click the assembling machine and Shift + left click the requester chest. That fills in the requests.",
+    "Open the output inserter, click the logistic network icon in the top right, then \"Connect\".",
+    "Set \"Enable if\" to item < target amount, for example fast inserter < 100.",
+    "Copy the block with Ctrl + C and paste it next to it with Ctrl + V. Change the recipe and repeat steps 2 and 4."
+   ],
+   "why": "The paste requests ingredients for 30 seconds of nonstop crafting, and the condition counts stock in the whole logistic network, including dismantled parts in storage chests, without any wire."
+  }
+ },
+ {
+  "id": "inserter-throughput-check",
+  "topic": "factory",
+  "sources": [
+   "https://wiki.factorio.com/Inserters",
+   "https://wiki.factorio.com/Inserter_capacity_bonus_(research)"
+  ],
+  "de": {
+   "title": "Greifarm als Flaschenhals finden",
+   "when": "Eine Maschine läuft nicht durch, obwohl das Fließband davor voll ist.",
+   "steps": [
+    "Zeige mit der Maus auf die Maschine. „Mangel an Komponenten“ heißt: Der Greifarm für die Zufuhr ist zu langsam. „Ausgang voll“ heißt: Der Greifarm für die Ausgabe ist zu langsam oder das Ausgabeband staut sich.",
+    "Rechne den Bedarf aus: Zutatenmenge × Maschinentempo ÷ Herstellungszeit = Teile pro Sekunde.",
+    "Vergleiche mit der Leistung pro Greifarm ohne Kapazitätsbonus: normal 0,86/s, Lang 1,25/s, Schnell 2,5/s, Massengreifarm 5/s.",
+    "Reicht einer nicht, setze einen zweiten daneben oder nimm den schnelleren Typ.",
+    "Erforsche Kapazitätsbonus für Greifarme: Stufe 2 verdoppelt alle normalen Typen auf 2 Teile pro Griff, Stufe 7 bringt 3. Massengreifarme steigen von 2 bis auf 12."
+   ],
+   "why": "Kurze Baupläne sind hungrig: Eisenzahnräder in Montagemaschine 2 brauchen 2 × 0,75 ÷ 0,5 = 3 Platten/s, also 2 Schnelle Greifarme statt 4 normaler (Werte von Kiste zu Kiste, vom Band können sie leicht abweichen)."
+  },
+  "en": {
+   "title": "Spot the inserter bottleneck",
+   "when": "A machine does not run nonstop although the belt in front of it is full.",
+   "steps": [
+    "Point at the machine. \"Item ingredient shortage\" means the input inserter is too slow. \"Output full\" means the output inserter is too slow or the output belt is backed up.",
+    "Calculate the demand: ingredient amount × machine speed ÷ crafting time = items per second.",
+    "Compare with the rate per inserter without capacity bonus: normal 0.86/s, long-handed 1.25/s, fast 2.5/s, bulk 5/s.",
+    "If one is not enough, place a second one next to it or use the faster type.",
+    "Research inserter capacity bonus: level 2 doubles all normal types to 2 items per swing, level 7 gives 3. Bulk inserters rise from 2 up to 12."
+   ],
+   "why": "Short recipes are hungry: iron gear wheels in assembling machine 2 need 2 × 0.75 ÷ 0.5 = 3 plates/s, so 2 fast inserters instead of 4 normal ones (chest-to-chest values, they can differ slightly from a belt)."
+  }
+ },
+ {
+  "id": "science-ratio-5-6-5-12-7-7",
+  "topic": "factory",
+  "fits": [
+   "automation-science-pack",
+   "logistic-science-pack",
+   "military-science-pack",
+   "chemical-science-pack",
+   "production-science-pack",
+   "utility-science-pack"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Science_pack"
+  ],
+  "de": {
+   "title": "Forschung im Verhältnis 5:6:5:12:7:7",
+   "when": "Deine Labore warten ständig auf eine Farbe, während andere Wissenschaftspakete sich stauen.",
+   "steps": [
+    "Baue bei gleicher Maschinenstufe 5 Montagemaschinen für Automatisierung, 6 für Logistik, 5 für Militär, 12 für Chemie, 7 für Produktion und 7 für Zubehör. Lass weg, was du noch nicht erforscht hast.",
+    "Lies die Menge an der Stufe ab: Montagemaschine 1 ergibt 30 Pakete pro Minute und Farbe, Montagemaschine 2 ergibt 45, Montagemaschine 3 ergibt 75.",
+    "Versorge die 5 Militär-Maschinen mit 1 Maschine für Schusswaffen-Munition, 2 für Panzerbrechende Munition, 4 für Granaten und 1 für Mauern. Versorge die 12 Chemie-Maschinen mit 10 für Motoren und 9 für Integrierte Schaltkreise.",
+    "Versorge die 7 Produktions-Maschinen mit 5 Maschinen für Produktivitätsmodule, 2 für Lichtbogenöfen und 3 für Gleise.",
+    "Versorge die 7 Zubehör-Maschinen mit 15 Maschinen für Leichtbauteile, 7 für Mikroprozessoren (ab Montagemaschine 2) und 7 für Flugrobotergestelle."
+   ],
+   "why": "Ein Paket kostet je nach Farbe 5, 6, 5, 12, 7 und 7 Sekunden Arbeitszeit, also laufen alle Farben mit genau so vielen Maschinen gleich schnell."
+  },
+  "en": {
+   "title": "Science in the ratio 5:6:5:12:7:7",
+   "when": "Your labs keep waiting for one colour while other science packs pile up.",
+   "steps": [
+    "At equal machine tier build 5 assembling machines for automation, 6 for logistic, 5 for military, 12 for chemical, 7 for production and 7 for utility science. Skip what you have not researched yet.",
+    "Read the output from the tier: assembling machine 1 gives 30 packs per minute per colour, assembling machine 2 gives 45, assembling machine 3 gives 75.",
+    "Feed the 5 military machines with 1 machine for firearm magazines, 2 for piercing rounds magazines, 4 for grenades and 1 for walls. Feed the 12 chemical machines with 10 for engine units and 9 for advanced circuits.",
+    "Feed the 7 production machines with 5 machines for productivity modules, 2 for electric furnaces and 3 for rails.",
+    "Feed the 7 utility machines with 15 machines for low density structures, 7 for processing units (assembling machine 2 or better) and 7 for flying robot frames."
+   ],
+   "why": "One pack takes 5, 6, 5, 12, 7 and 7 seconds of machine time depending on colour, so that many machines make every colour at the same rate."
+  }
+ },
+ {
+  "id": "efficiency-modules-drills",
+  "topic": "factory",
+  "sources": [
+   "https://wiki.factorio.com/Efficiency_module"
+  ],
+  "de": {
+   "title": "3 Effizienzmodule in jeden Erzförderer",
+   "when": "Deine Mine zieht viel Strom und ihre Verschmutzung lockt ständig Beißer an.",
+   "steps": [
+    "Erforsche Effizienzmodule und baue Effizienzmodule der Stufe 1. Eins kostet 5 Integrierte und 5 Elektronische Schaltkreise.",
+    "Nimm die Module in die Hand und klicke mit Strg + Linksklick auf jeden Elektrischen Erzförderer. Jeder Klick füllt alle 3 Plätze.",
+    "Bleib bei Stufe 1. Höhere Stufen bringen im Erzförderer nichts mehr, wenn 3 Module drin sind.",
+    "Danach kommen Maschinen mit 2 Plätzen dran: Im Betrieb sinkt der Lichtbogenofen von 180 auf 72 kW, Montagemaschine 2 von 150 auf 60 kW."
+   ],
+   "why": "3 × −30 % wären −90 %, aber bei −80 % ist Schluss: Der Erzförderer fällt von 90 auf 18 kW, und weil Verschmutzung am Stromverbrauch hängt, von 10 auf 2 pro Minute."
+  },
+  "en": {
+   "title": "3 efficiency modules in every mining drill",
+   "when": "Your mine draws a lot of power and its pollution keeps attracting biters.",
+   "steps": [
+    "Research efficiency modules and build level 1 efficiency modules. One costs 5 advanced and 5 electronic circuits.",
+    "Hold the modules and Ctrl + left click each electric mining drill. Each click fills all 3 slots.",
+    "Stay at level 1. Higher levels add nothing in a mining drill once it holds 3 modules.",
+    "Next do machines with 2 slots: while working, an electric furnace drops from 180 to 72 kW, an assembling machine 2 from 150 to 60 kW."
+   ],
+   "why": "3 × −30% would be −90%, but the floor is −80%: the drill falls from 90 to 18 kW, and because pollution follows power use, from 10 to 2 per minute."
+  }
+ },
+ {
+  "id": "productivity-plus-one-beacon",
+  "topic": "factory",
+  "fits": [
+   "rocket-silo"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Beacon",
+   "https://www.factorio.com/blog/post/fff-409",
+   "https://forums.factorio.com/119637"
+  ],
+  "de": {
+   "title": "Produktivität in die Maschine, Tempo in den Effektverteiler",
+   "when": "Produktivitätsmodule sparen Rohstoffe, machen deine Maschinen aber quälend langsam.",
+   "steps": [
+    "Fülle zuerst das Raketensilo und die Labore mit Produktivitätsmodulen, danach Montagemaschinen 3 für Wissenschaftspakete und teure Zwischenprodukte. In Maschinen für Endprodukte wie Fließbänder passen sie nicht.",
+    "Erforsche Effektübertragung. Stelle einen Effektverteiler so auf, dass höchstens 2 Kacheln zwischen ihm und der Maschine frei sind. Setze 2 Tempomodule hinein.",
+    "Plane so, dass ein Effektverteiler mehrere Maschinen erreicht. Seine Fläche ist 9 × 9 Kacheln, und eine Maschine zählt schon, wenn eine ihrer Kacheln darin liegt.",
+    "Stelle weitere nur dazu, wenn du wirklich mehr Tempo brauchst. Insgesamt kommt von den Modulwerten so viel an: 1 Verteiler = 150 %, 4 = 300 %, 8 = 424 %, 12 = 520 %.",
+    "Lass keine leeren Effektverteiler in Reichweite stehen. Auch sie zählen mit und schwächen die anderen."
+   ],
+   "why": "Montagemaschine 3 mit 4 Produktivitätsmodulen 3 hat nur Tempo 0,5; ein Effektverteiler mit 2 Tempomodulen 3 hebt es auf 2,375 bei weiter +40 % Produkten. Im Raketensilo reichen mit 4 Produktivitätsmodulen 3 dann 72 statt 100 Durchläufe pro Rakete. Jeder Effektverteiler zieht 480 kW."
+  },
+  "en": {
+   "title": "Productivity in the machine, speed in the beacon",
+   "when": "Productivity modules save resources but make your machines painfully slow.",
+   "steps": [
+    "Fill the rocket silo and the labs with productivity modules first, then assembling machines 3 that make science packs and expensive intermediates. Machines making end products such as belts do not accept them.",
+    "Research effect transmission. Place a beacon so that at most 2 tiles are free between it and the machine. Put 2 speed modules in it.",
+    "Plan so that one beacon reaches several machines. Its area is 9 × 9 tiles, and a machine counts as soon as one of its tiles lies inside.",
+    "Add more only if you really need the speed. This much of the module values arrives in total: 1 beacon = 150%, 4 = 300%, 8 = 424%, 12 = 520%.",
+    "Leave no empty beacons in range. They count too and weaken the others."
+   ],
+   "why": "Assembling machine 3 with 4 productivity modules 3 runs at only speed 0.5; one beacon with 2 speed modules 3 lifts it to 2.375 and keeps the +40% products. In the rocket silo 4 productivity modules 3 mean 72 instead of 100 crafts per rocket. Each beacon draws 480 kW."
+  }
+ },
+ {
+  "id": "steam-ratio-2-0",
+  "topic": "power",
+  "sources": [
+   "https://wiki.factorio.com/Power_production",
+   "https://wiki.factorio.com/Fluid_system"
+  ],
+  "de": {
+   "title": "Dampfstrom richtig rechnen: 1 : 200 : 400 statt 1 : 20 : 40",
+   "when": "Du brauchst mehr Strom, und alte Anleitungen sagen dir, dass du pro 20 Heizkessel ein neues Pumpwerk bauen musst.",
+   "steps": [
+    "Baue pro Heizkessel genau 2 Dampfmaschinen. Das gibt 1,8 MW pro Heizkessel. Der Blueprint hat 4 Heizkessel und 8 Dampfmaschinen, also 7,2 MW.",
+    "Setze die Heizkessel in eine Reihe und verbinde ihre Wasseranschlüsse. Das Wasser läuft durch alle hindurch. Ein einziges Pumpwerk liefert genug für 200 Heizkessel.",
+    "Halte das ganze Wassernetz innerhalb von 320 x 320 Feldern, sonst fließt nichts mehr. Bei vielen Heizkesseln baust du also mehrere Reihen nebeneinander oder setzt eine Pumpe dazwischen.",
+    "Begrenze die Reihe nach der Kohle: Ein gelbes Fließband (15 pro Sekunde) versorgt 33 Heizkessel, also 66 Dampfmaschinen und rund 59 MW.",
+    "Befülle die Heizkessel mit Befeuerten Greifarmen. Sie tanken sich selbst aus der Kohle und laufen auch bei Stromausfall weiter, solange Kohle auf dem Band liegt."
+   ],
+   "why": "1 Wasser wird zu 10 Dampf: Ein Heizkessel braucht nur 6 Wasser pro Sekunde, ein Pumpwerk liefert 1200, und jeder Heizkessel verbrennt 0,45 Kohle pro Sekunde."
+  },
+  "en": {
+   "title": "Steam power maths: 1 : 200 : 400, not 1 : 20 : 40",
+   "when": "You need more power and old guides tell you to build a new offshore pump for every 20 boilers.",
+   "steps": [
+    "Build exactly 2 steam engines per boiler. That gives 1.8 MW per boiler. The blueprint has 4 boilers and 8 steam engines, that is 7.2 MW.",
+    "Put the boilers in a row and join their water connections. Water passes through all of them. One offshore pump delivers enough for 200 boilers.",
+    "Keep the whole water network inside 320 x 320 tiles, otherwise nothing flows any more. With many boilers, build several rows side by side or put a pump in between.",
+    "Size the row by coal: one yellow belt (15 per second) feeds 33 boilers, which is 66 steam engines and about 59 MW.",
+    "Load the boilers with burner inserters. They refuel themselves from the coal and keep working in a blackout as long as coal is on the belt."
+   ],
+   "why": "1 water becomes 10 steam: a boiler needs only 6 water per second, an offshore pump delivers 1200, and each boiler burns 0.45 coal per second."
+  }
+ },
+ {
+  "id": "solar-block-12x12",
+  "topic": "power",
+  "fits": [
+   "solar-panel",
+   "accumulator"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Solar_panel",
+   "https://wiki.factorio.com/Power_production"
+  ],
+  "de": {
+   "title": "Solarblock 12x12: 11 Solarpanels, 9 Akkumulatoren, 1 Umspannwerk",
+   "when": "Du willst Solarstrom, der auch nachts reicht, und suchst ein Muster zum Aneinanderreihen.",
+   "steps": [
+    "Baue den Block nach Plan: 8 Solarpanels oben in zwei Reihen, 2 unten links, 1 unten rechts. In die Mitte kommt das Umspannwerk, darum herum 9 Akkumulatoren.",
+    "Ziehe mit Strg+C eine Auswahl über den Block und setze Kopien im Abstand von genau 12 Feldern. Die Umspannwerke verbinden sich von selbst (Reichweite 18).",
+    "Rechne mit rund 450 kW Dauerleistung pro Block. Für 10 MW brauchst du also 23 Blöcke.",
+    "Baust du frei, halte dich an 25 Solarpanels auf 21 Akkumulatoren, grob 6 zu 5."
+   ],
+   "why": "Ein Solarpanel liefert am Tag 60 kW, im Schnitt aber nur 42 kW; ideal sind 0,847 Akkumulatoren pro Solarpanel, der Block hat 0,818 und nutzt 139 von 144 Feldern."
+  },
+  "en": {
+   "title": "12x12 solar block: 11 solar panels, 9 accumulators, 1 substation",
+   "when": "You want solar power that lasts through the night and need a pattern you can tile.",
+   "steps": [
+    "Build the block from the plan: 8 solar panels on top in two rows, 2 at the bottom left, 1 at the bottom right. The substation goes in the middle with 9 accumulators around it.",
+    "Select the block with Ctrl+C and place copies exactly 12 tiles apart. The substations connect on their own (reach 18).",
+    "Count on about 450 kW of constant power per block. 10 MW therefore needs 23 blocks.",
+    "If you build freely, stick to 25 solar panels per 21 accumulators, roughly 6 to 5."
+   ],
+   "why": "A solar panel gives 60 kW in daylight but only 42 kW on average; the ideal is 0.847 accumulators per panel, the block has 0.818 and uses 139 of 144 tiles."
+  }
+ },
+ {
+  "id": "oil-cracking-pump-threshold",
+  "topic": "power",
+  "fits": [
+   "advanced-oil-processing",
+   "heavy-oil-cracking",
+   "light-oil-cracking"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Circuit_network_cookbook",
+   "https://wiki.factorio.com/Oil_processing"
+  ],
+  "de": {
+   "title": "Spalten nur bei Überschuss: Tank + Pumpe als Ventil",
+   "when": "Das Spalten frisst dein ganzes Schweröl, oder die Ölraffinerien stehen still, weil ein einziger Ausgang voll ist.",
+   "steps": [
+    "Leite das Schweröl der Ölraffinerien in einen Lagertank. Zweige die Leitung zum Schmiermittel direkt am Tank ab, also vor der Pumpe.",
+    "Setze eine Pumpe an den Tank. Sie zeigt zu den Chemiefabriken mit „Schweröl zu Leichtöl spalten“.",
+    "Drücke Alt+R und klicke erst den Lagertank, dann die Pumpe an. Öffne die Pumpe und stelle „Aktiv wenn“ auf Schweröl > 15000.",
+    "Baue dasselbe für Leichtöl: eigener Tank, Pumpe mit Leichtöl > 15000, dahinter „Leichtöl zu Flüssiggas spalten“. Auf 8 Ölraffinerien mit Fortgeschrittener Ölverarbeitung kommen 2 Chemiefabriken für Schweröl und 7 für Leichtöl.",
+    "Gib auch dem Flüssiggas einen Notausgang: Tank, Pumpe mit Flüssiggas > 20000, dahinter „Festbrennstoff aus Flüssiggas“. Eine Chemiefabrik schafft das Gas einer Ölraffinerie. Verbrenne den Festbrennstoff in Heizkesseln."
+   ],
+   "why": "Ein Lagertank fasst 25000, also bleiben 15000 als Reserve; mit vollem Spalten liefert eine Ölraffinerie 19,5 Flüssiggas pro Sekunde, und eine Chemiefabrik macht aus 20 pro Sekunde Festbrennstoff."
+  },
+  "en": {
+   "title": "Crack only the surplus: tank + pump as a valve",
+   "when": "Cracking eats all your heavy oil, or the refineries stand still because one single output is full.",
+   "steps": [
+    "Send the heavy oil from the refineries into a storage tank. Branch the lubricant line off directly at the tank, so before the pump.",
+    "Put a pump on the tank. It points towards the chemical plants running heavy oil cracking.",
+    "Press Alt+R, click the storage tank, then the pump. Open the pump and set \"Enable if\" to heavy oil > 15000.",
+    "Build the same for light oil: its own tank, a pump with light oil > 15000, then light oil cracking behind it. 8 refineries on advanced oil processing need 2 chemical plants for heavy oil and 7 for light oil.",
+    "Give petroleum gas an emergency exit too: tank, pump with petroleum gas > 20000, then solid fuel from petroleum gas. One chemical plant handles the gas of one refinery. Burn the solid fuel in boilers."
+   ],
+   "why": "A storage tank holds 25000, so 15000 stay in reserve; with full cracking one refinery yields 19.5 petroleum gas per second, and one chemical plant turns 20 per second into solid fuel."
+  }
+ },
+ {
+  "id": "steam-as-night-reserve",
+  "topic": "power",
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Circuit_network_cookbook",
+   "https://wiki.factorio.com/Decider_combinator",
+   "https://wiki.factorio.com/Power_switch",
+   "https://wiki.factorio.com/Electric_system"
+  ],
+  "de": {
+   "title": "Dampf nur als Reserve: Stromschalter mit Gedächtnis",
+   "when": "Du hast Solarstrom, aber die Dampfmaschinen verbrennen nachts trotzdem Kohle, während die Akkumulatoren voll bleiben.",
+   "steps": [
+    "Trenne das Dampfkraftwerk vom Hauptnetz: Drücke Alt+C und löse jedes Stromkabel zwischen beiden. Verbinde dann eine Seite des Stromschalters mit dem Hauptnetz, die andere mit dem Dampfkraftwerk. Es darf keine zweite Verbindung geben.",
+    "Stelle einen Akkumulator und einen Kombinator für Vergleiche ins Hauptnetz. Rotes Signalkabel (Alt+R): Akkumulator zum Eingang des Kombinators. Der Akkumulator sendet seinen Ladestand in Prozent als Signal A.",
+    "Grünes Signalkabel (Alt+G): Ausgang des Kombinators zu seinem eigenen Eingang und weiter zum Stromschalter.",
+    "Stelle im Kombinator drei Bedingungen ein: A < 20 ODER A < 80 UND Signal „Ja“ (grünes Häkchen) = 1. Ausgang: Signal „Ja“ mit Wert 1.",
+    "Öffne den Stromschalter und stelle „Aktiv wenn“ auf Signal „Ja“ = 1. Befülle die Heizkessel mit Befeuerten Greifarmen, damit sie ohne Strom starten."
+   ],
+   "why": "Ohne Schalter liefern Dampfmaschinen immer vor den Akkumulatoren; weil UND vor ODER gerechnet wird, geht der Dampf unter 20 % an und erst bei 80 % wieder aus, statt ständig zu flackern."
+  },
+  "en": {
+   "title": "Steam only as backup: a power switch with memory",
+   "when": "You have solar power, but at night the steam engines still burn coal while the accumulators stay full.",
+   "steps": [
+    "Separate the steam plant from the main grid: press Alt+C and remove every copper wire between the two. Then connect one side of the power switch to the main grid and the other side to the steam plant. There must be no second connection.",
+    "Put one accumulator and one decider combinator on the main grid. Red wire (Alt+R): accumulator to the combinator input. The accumulator sends its charge in percent as signal A.",
+    "Green wire (Alt+G): combinator output back to its own input and on to the power switch.",
+    "Set three conditions in the combinator: A < 20 OR A < 80 AND check signal = 1. Output: check signal with value 1.",
+    "Open the power switch and set \"Enable if\" to check signal = 1. Load the boilers with burner inserters so they start without power."
+   ],
+   "why": "Without the switch, steam engines always deliver before accumulators; because AND is evaluated before OR, steam turns on below 20% and off only at 80% instead of flickering."
+  }
+ },
+ {
+  "id": "nuclear-2x2-neighbour-bonus",
+  "topic": "power",
+  "fits": [
+   "uranium-235",
+   "uranium-fuel-cell"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Nuclear_power",
+   "https://wiki.factorio.com/Nuclear_reactor",
+   "https://wiki.factorio.com/Heat_pipe"
+  ],
+  "de": {
+   "title": "4 Kernreaktoren im Quadrat: 480 MW und kein verschwendetes Uran",
+   "when": "Du steigst auf Atomstrom um und willst aus jedem Uran-Brennelement das Maximum holen.",
+   "steps": [
+    "Setze 4 Kernreaktoren Kante an Kante als 2x2-Quadrat, ohne Versatz. Der Bonus zählt nur, wenn die Wärmeanschlüsse genau aufeinandertreffen.",
+    "Schließe außen Wärmerohre an: 48 Wärmetauscher, verteilt auf mindestens 4 kurze Stränge, dahinter 83 Dampfturbinen. Ein Pumpwerk liefert genug Wasser für alle.",
+    "Gib jedem Kernreaktor einen Greifarm für Uran-Brennelemente und einen zweiten, der das Verbrauchte Uran-Brennelement herausholt.",
+    "Verbinde einen Kernreaktor per rotem Signalkabel (Alt+R) mit dem Eingang eines Kombinators für Vergleiche. Aktiviere am Reaktor „Temperatur auslesen“ (Signal T) und „Brennstoff auslesen“. Bedingungen: T < 650 UND Uran-Brennelement = 0. Ausgang: Signal „Ja“ mit Wert 1.",
+    "Verbinde den Ausgang per grünem Signalkabel (Alt+G) mit allen 4 Brennstoff-Greifarmen. Stelle dort „Aktiv wenn“ auf „Ja“ = 1 und „Greifarmkapazität begrenzen“ auf 1. So zünden alle 4 gleichzeitig mit je einem Brennelement."
+   ],
+   "why": "Jeder Nachbar mit Brennstoff gibt +100 %: Im Quadrat hat jeder Kernreaktor 2 Nachbarn, also 3 × 40 MW = 120 MW statt 40 MW, und nachgelegt wird erst, wenn die gespeicherte Wärme fast verbraucht ist."
+  },
+  "en": {
+   "title": "4 reactors in a square: 480 MW and no wasted uranium",
+   "when": "You move to nuclear power and want the most out of every uranium fuel cell.",
+   "steps": [
+    "Place 4 nuclear reactors edge to edge as a 2x2 square with no offset. The bonus only counts when the heat connections meet exactly.",
+    "Attach heat pipes on the outside: 48 heat exchangers spread over at least 4 short lines, followed by 83 steam turbines. One offshore pump delivers enough water for all of them.",
+    "Give every reactor one inserter for uranium fuel cells and a second one that removes the depleted uranium fuel cell.",
+    "Connect one reactor with a red wire (Alt+R) to the input of a decider combinator. On the reactor, tick \"Read temperature\" (signal T) and \"Read fuel\". Conditions: T < 650 AND uranium fuel cell = 0. Output: check signal with value 1.",
+    "Connect the output with a green wire (Alt+G) to all 4 fuel inserters. Set \"Enable if\" to check signal = 1 there and \"Override hand size\" to 1. All 4 reactors then start together with one fuel cell each."
+   ],
+   "why": "Every fuelled neighbour gives +100%: in the square each reactor has 2 neighbours, so 3 × 40 MW = 120 MW instead of 40 MW, and new fuel only goes in once the stored heat is nearly used up."
+  }
+ },
+ {
+  "id": "chain-in-rail-out",
+  "topic": "trains",
+  "sources": [
+   "https://wiki.factorio.com/Tutorial:Train_signals",
+   "https://wiki.factorio.com/Rail_signal"
+  ],
+  "de": {
+   "title": "Kreuzungen ohne Stau: Kettensignal rein, Zugsignal raus",
+   "when": "Züge bleiben mitten auf einer Kreuzung stehen und blockieren sich gegenseitig.",
+   "steps": [
+    "Lege zuerst deinen längsten Zug fest. Rechne 7 Felder pro Fahrzeug: 1 Lokomotive + 4 Güterwaggons = 35 Felder.",
+    "Setze vor jede Einfahrt der Kreuzung ein Zug-Kettensignal, in Fahrtrichtung rechts neben das Gleis. Auch Signale innerhalb der Kreuzung sind immer Zug-Kettensignale.",
+    "Setze hinter jede Ausfahrt ein normales Zugsignal, ebenfalls rechts.",
+    "Lass hinter dem Zugsignal einer Ausfahrt mindestens eine ganze Zuglänge frei, bevor das nächste Signal oder die nächste Kreuzung kommt. Bei 1+4 sind das 36 Felder.",
+    "Kontrolle: Nimm ein Zugsignal in die Hand. Das Spiel färbt dann die Blöcke ein. Haben Ausfahrt und Kreuzung dieselbe Farbe, fehlt dort ein Signal."
+   ],
+   "why": "Ein Zug-Kettensignal lässt den Zug erst los, wenn auch der Block hinter der Kreuzung frei ist, darum hält kein Zug auf der Kreuzung selbst."
+  },
+  "en": {
+   "title": "Junctions without jams: chain signal in, rail signal out",
+   "when": "Trains stop in the middle of a junction and block each other.",
+   "steps": [
+    "Fix your longest train first. Count 7 tiles per vehicle: 1 locomotive + 4 cargo wagons = 35 tiles.",
+    "Put a rail chain signal in front of every junction entrance, on the right side of the track in driving direction. Signals inside the junction are always chain signals too.",
+    "Put a normal rail signal behind every exit, also on the right.",
+    "After an exit rail signal, keep at least one full train length free before the next signal or junction. For a 1+4 train that is 36 tiles.",
+    "Check: hold a rail signal in your hand. The game then colours the blocks. If exit and junction share one colour, a signal is missing there."
+   ],
+   "why": "A chain signal only releases a train when the block behind the junction is free as well, so no train stops on the junction itself."
+  }
+ },
+ {
+  "id": "stacker-and-train-limit",
+  "topic": "trains",
+  "sources": [
+   "https://wiki.factorio.com/Train_stop",
+   "https://wiki.factorio.com/Tutorial:Train_signals",
+   "https://forums.factorio.com/viewtopic.php?p=514005",
+   "https://forums.factorio.com/viewtopic.php?p=558470"
+  ],
+  "de": {
+   "title": "Warteplatz + Zugbeschränkung: kein Rückstau auf der Hauptstrecke",
+   "when": "Mehrere Züge wollen zur selben Zughaltestelle und stauen sich bis auf die Hauptstrecke.",
+   "steps": [
+    "Baue vor der Zughaltestelle parallele Wartegleise. Jedes muss zwischen seinen Signalen einen ganzen Zug fassen (7 Felder pro Fahrzeug).",
+    "Setze vor die Aufteilung ein Zug-Kettensignal und an den Anfang jedes Wartegleises ein Zugsignal.",
+    "Setze ans Ende jedes Wartegleises ein Zug-Kettensignal. Setze direkt vor jeden Bahnsteig ein Zugsignal.",
+    "Öffne die Zughaltestelle und setze den Haken bei „Zugbeschränkung aktivieren“. Der Wert ist Bahnsteig plus Wartegleise: bei 1 Bahnsteig und 3 Wartegleisen also 4.",
+    "Zähle die Zugbeschränkungen aller Zughaltestellen einer Linie zusammen (Beladen + Entladen). Setze mindestens einen Zug weniger ein als diese Summe."
+   ],
+   "why": "Die Zugbeschränkung zählt auch Züge, die noch unterwegs sind, darum fährt nur los, wer sicher einen Platz bekommt; ein freier Platz in der Summe verhindert, dass alle aufeinander warten."
+  },
+  "en": {
+   "title": "Stacker + train limit: no queue on the main line",
+   "when": "Several trains want the same train stop and queue back onto the main line.",
+   "steps": [
+    "Build parallel waiting tracks in front of the train stop. Each must hold one full train between its signals (7 tiles per vehicle).",
+    "Put a rail chain signal before the split and a rail signal at the start of every waiting track.",
+    "Put a rail chain signal at the end of every waiting track. Put a rail signal directly before each platform.",
+    "Open the train stop and tick \"Enable train limit\". The value is platform plus waiting tracks: with 1 platform and 3 waiting tracks that is 4.",
+    "Add up the train limits of all stops on one line (loading + unloading). Run at least one train fewer than that sum."
+   ],
+   "why": "The train limit also counts trains still on their way, so only trains with a guaranteed place depart; one spare place in the total stops them all waiting for each other."
+  }
+ },
+ {
+  "id": "refuel-interrupt",
+  "topic": "trains",
+  "sources": [
+   "https://www.factorio.com/blog/post/fff-389",
+   "https://wiki.factorio.com/Railway",
+   "https://wiki.factorio.com/Locomotive",
+   "https://forums.factorio.com/viewtopic.php?p=637091"
+  ],
+  "de": {
+   "title": "Züge tanken von allein: Unterbrechung statt Tankstopp im Fahrplan",
+   "when": "Züge bleiben ohne Brennstoff liegen, oder jeder Zug verliert Zeit an einem festen Tankstopp.",
+   "steps": [
+    "Baue eine Zughaltestelle namens „Tanken“. Stelle eine Kiste mit Festbrennstoff und einen Schnellen Greifarm neben den Platz der Lokomotive. Setze die Zugbeschränkung auf 1.",
+    "Öffne eine Lokomotive, klicke „+ Unterbrechung hinzufügen“ und gib ihr einen Namen.",
+    "Füge zwei Bedingungen mit UND hinzu: „Brennstoff (beliebiger Lokomotive)“ mit Festbrennstoff < 20, und „Haltestelle ist nicht voll“ mit Tanken. Fährst du mit Kohle, nimm Kohle < 60.",
+    "Füge als Unterbrechungs-Haltestelle Tanken hinzu. Wartebedingung dort: „Voller Brennstoff“ ODER 10 Sekunden Inaktivität, damit kein Zug hängen bleibt.",
+    "Öffne die anderen Züge und wähle bei „+ Unterbrechung hinzufügen“ dieselbe Unterbrechung aus der Liste. Eine gemeinsame Zuggruppe nimmst du nur für Züge mit gleichem Fahrplan."
+   ],
+   "why": "Ein Zug prüft Unterbrechungen immer dann, wenn er eine Haltestelle verlassen will; 20 Festbrennstoff sind 240 MJ und reichen bei 600 kW noch 400 Sekunden Vollgas."
+  },
+  "en": {
+   "title": "Trains refuel themselves: an interrupt instead of a fuel stop in the schedule",
+   "when": "Trains run dry, or every train wastes time at a fixed fuel stop.",
+   "steps": [
+    "Build a train stop called \"Fuel\". Put a chest with solid fuel and a fast inserter next to where the locomotive stands. Set the train limit to 1.",
+    "Open a locomotive, click \"+ Add interrupt\" and give it a name.",
+    "Add two conditions joined with AND: \"Fuel (any locomotive)\" with solid fuel < 20, and \"Station is not full\" with Fuel. If you run on coal, use coal < 60.",
+    "Add Fuel as the interrupt station. Wait condition there: \"Full fuel\" OR 10 seconds of inactivity, so no train gets stuck.",
+    "Open your other trains and pick the same interrupt from the list under \"+ Add interrupt\". Use a shared train group only for trains with the same schedule."
+   ],
+   "why": "A train checks its interrupts whenever it is about to leave a stop; 20 solid fuel are 240 MJ, enough for another 400 seconds at full throttle with 600 kW."
+  }
+ },
+ {
+  "id": "wall-with-flamethrowers",
+  "topic": "defence",
+  "fits": [
+   "stone-wall",
+   "gun-turret",
+   "flamethrower-turret"
+  ],
+  "sources": [
+   "https://wiki.factorio.com/Flamethrower_turret"
+  ],
+  "de": {
+   "title": "Mauer-Abschnitt, der hält: Mauer, Lücke, Geschütztürme, Flammenwerfer",
+   "when": "Größere Angriffe zerbeißen deine Geschütztürme, obwohl genug Munition drin ist.",
+   "steps": [
+    "Baue die Mauer 2 Felder dick. Lass dahinter 3 Felder frei, dann kommen die Geschütztürme. Beißer treffen nur 0,5 bis 1,5 Felder weit.",
+    "Setze alle 12 Felder einen Flammenwerfer-Geschützturm, Front nach außen, mit seiner Vorderkante 5 Felder hinter der Vorderkante der Mauer. Er trifft nichts, was näher als 6 Felder an seiner Mitte ist. So brennt es genau vor der Mauer.",
+    "Verbinde die Flammenwerfer-Geschütztürme mit Unterirdischen Rohren und speise Rohöl ein. Leichtöl macht 10 % mehr Schaden.",
+    "Lege ein Fließband mit Munition hinter die Türme und setze je Geschützturm einen Greifarm dazwischen.",
+    "Baue nie in Reichweite von Würmern: Kleine schießen 25 Felder weit, mittelgroße 30, große 38, riesige 48. Räume sie vorher weg."
+   ],
+   "why": "Mauern sind zu 100 % feuerfest, und ein Flammenwerfer-Geschützturm reicht 30 Felder weit, ein Geschützturm nur 18: Gegner brennen also schon, bevor riesige Speier auf ihre 16 Felder herankommen."
+  },
+  "en": {
+   "title": "A wall section that holds: wall, gap, gun turrets, flamethrower",
+   "when": "Larger attacks chew up your gun turrets although they have enough ammo.",
+   "steps": [
+    "Build the wall 2 tiles thick. Leave 3 free tiles behind it, then place the gun turrets. Biters only reach 0.5 to 1.5 tiles.",
+    "Place one flamethrower turret every 12 tiles, facing outwards, with its front edge 5 tiles behind the front edge of the wall. It cannot hit anything closer than 6 tiles to its centre, so the fire lands right in front of the wall.",
+    "Link the flamethrower turrets with pipes to ground and feed them crude oil. Light oil deals 10% more damage.",
+    "Run an ammo belt behind the turrets and put one inserter between the belt and each gun turret.",
+    "Never build inside worm range: small worms shoot 25 tiles, medium ones 30, big ones 38, behemoths 48. Clear them first."
+   ],
+   "why": "Walls are 100% fire resistant, and a flamethrower turret reaches 30 tiles while a gun turret reaches only 18, so enemies already burn before behemoth spitters get within their 16 tiles."
+  }
+ },
+ {
+  "id": "pollution-small-cloud",
+  "topic": "defence",
+  "sources": [
+   "https://wiki.factorio.com/Pollution",
+   "https://wiki.factorio.com/Efficiency_module",
+   "https://wiki.factorio.com/Controls"
+  ],
+  "de": {
+   "title": "Weniger Angriffe: Wolke klein halten, Nester darin räumen",
+   "when": "Du wirst ständig angegriffen und kommst mit Munition und Reparaturen nicht hinterher.",
+   "steps": [
+    "Öffne die Karte mit M oder Tab. Die rote Wolke ist deine Umweltverschmutzung. Siehst du keine, schalte sie über die Anzeige-Knöpfe der Karte ein.",
+    "Räume zuerst alle Beißer- und Speiernester, die in der Wolke liegen oder die sie gleich erreicht.",
+    "Stecke 3 Effizienzmodule der ersten Stufe in jeden Elektrischen Erzförderer. Der Strombedarf sinkt von 90 auf 18 kW, die Verschmutzung von 10 auf 2 pro Minute.",
+    "Ersetze danach Heizkessel durch Solarpanels. Ein Heizkessel macht unter Volllast 30 pro Minute, so viel wie 3 Erzförderer ohne Module.",
+    "Stelle Radare an den Rand. Jedes überwacht 7x7 Chunks dauerhaft, und das Spiel warnt dich, wenn dort eine neue Feindbasis entsteht."
+   ],
+   "why": "Nester schlucken Verschmutzung und schicken dafür Angreifer; die Verschmutzung folgt dem Stromverbrauch, und 3 × 30 % erreichen schon mit dem billigsten Modul die Grenze von 80 % Ersparnis."
+  },
+  "en": {
+   "title": "Fewer attacks: shrink the cloud, clear the nests inside it",
+   "when": "You are attacked all the time and cannot keep up with ammo and repairs.",
+   "steps": [
+    "Open the map with M or Tab. The red cloud is your pollution. If you see none, switch it on with the display buttons of the map.",
+    "First clear every biter and spitter spawner that lies in the cloud or that it is about to reach.",
+    "Put 3 level 1 efficiency modules into every electric mining drill. Power demand drops from 90 to 18 kW, pollution from 10 to 2 per minute.",
+    "Then replace boilers with solar panels. A boiler makes 30 per minute at full load, as much as 3 mining drills without modules.",
+    "Place radars at the edge. Each one watches 7x7 chunks permanently, and the game alerts you when a new enemy base appears there."
+   ],
+   "why": "Spawners absorb pollution and send attackers in return; pollution follows power use, and 3 × 30% already hits the 80% savings cap with the cheapest module."
+  }
+ }
+]

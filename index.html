@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factorio-Planer</title>
+<meta name="description" content="Produkt und Menge wählen, Stückliste und fertigen Factorio-Blueprint bekommen.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%231a4d73'/%3E%3Cpath d='M3 5h7v3h3v5H6v-3H3z' fill='none' stroke='%23fff' stroke-width='1.3'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/TitilliumWeb-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="order">
+  <form id="targets" autocomplete="off"></form>
+  <div class="settings" id="settings"></div>
+</header>
+<main>
+  <section class="parts" id="parts" aria-live="polite"></section>
+  <section class="sheet" id="sheet">
+    <div class="bar"><div class="views" role="tablist" id="views"></div><button type="button" class="primary" id="lend" hidden></button></div>
+    <canvas id="map" tabindex="0"></canvas>
+    <div id="flow" hidden></div>
+    <div id="tricks" hidden></div>
+    <div class="zoom" id="zoom"></div>
+    <aside class="title-block" id="titleblock"></aside>
+    <div class="tip" id="tip" hidden></div>
+  </section>
+</main>
+<dialog id="catalog"></dialog>
+<dialog id="graphics"></dialog>
+<noscript>Der Planer braucht JavaScript.</noscript>
+</body>
+</html>
