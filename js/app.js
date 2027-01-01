@@ -218,10 +218,11 @@ function askForGraphics() {
   const input = h('input', { type: 'file', webkitdirectory: true, hidden: true, onchange: e => use(fromList(e.target.files)) });
   dialog.ondragover = e => e.preventDefault();
   dialog.ondrop = e => { e.preventDefault(); const entry = e.dataTransfer.items[0]?.webkitGetAsEntry(); use(entry?.isDirectory ? fromFolder(entry) : () => null); };
+  const marked = text => text.split('`').map((part, i) => (i % 2 ? h('code', {}, part) : part));
   const system = /mac|linux/i.exec(navigator.platform)?.[0].toLowerCase() ?? 'windows';
   dialog.replaceChildren(h('h2', {}, t('graphicsTitle')), h('p', {}, t('graphicsIntro')),
     h('div', {}, Object.entries(t('graphicsSteps')).map(([name, steps]) => h('details', { name: 'system', open: name.toLowerCase() === system }, h('summary', {}, name),
-      h('ol', {}, steps.map(step => h('li', {}, step.split('`').map((part, i) => (i % 2 ? h('code', {}, part) : part)))))))), h('p', {}, t('graphicsOr')),
+      h('ol', {}, steps.map(step => h('li', {}, marked(step))))))), h('p', {}, marked(t('graphicsOr'))),
     h('div', { className: 'actions' }, button(t('graphicsPick'), () => input.click(), { className: 'primary' }), button(t('close'), () => dialog.close())), input, status, h('p', { className: 'hint' }, t('graphicsNote')));
   dialog.showModal();
 }

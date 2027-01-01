@@ -1,5 +1,7 @@
 # Factorio-Planer
 
+**Zur Seite: https://mou67.github.io/Factorio-Planner/**
+
 Webseite für Factorio 2.1 (Grundspiel, ohne Space Age). Produkt und Menge pro Minute wählen, dann zeigt sie:
 
 - **Stückliste:** alle Maschinen, Bänder, Greifarme, Rohstoffe und der Strombedarf
