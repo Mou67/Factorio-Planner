@@ -66,4 +66,8 @@ node --test
 
 The game writes `data-raw-dump.json` to the folder `script-output` in the Factorio user data. The script writes `data/factorio.json` and `data/sprites.json` (numbers and file names only).
 
+## License
+
+The code is under the [MIT License](LICENSE). The font Titillium Web has its own license, the [SIL Open Font License](fonts/LICENSE-TitilliumWeb.txt).
+
 Not an official project. Factorio belongs to Wube Software.
