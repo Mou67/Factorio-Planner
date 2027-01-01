@@ -114,7 +114,7 @@ export function createMap(canvas, data, { onHover = () => {}, covered = () => ({
     if (back) { ctx.fillStyle = back; box(x - size * 0.58, y - size * 0.58, size * 1.16, size * 1.16, size * 0.16); ctx.fill(); }
     if (img) { ctx.drawImage(img, x - size / 2, y - size / 2, size, size); return; }
     ctx.fillStyle = '#fff'; ctx.font = `600 ${size * 0.6}px Titillium Web`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    if (iconOf(id)) ctx.fillText(initials(iconOf(id).de), x, y);
+    if (iconOf(id)) ctx.fillText(initials(iconOf(id)), x, y);
   };
 
   function entity(e, s) {

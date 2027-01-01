@@ -1,5 +1,5 @@
 {
-  "name": "factorio-planer",
+  "name": "factorio-planner",
   "private": true,
   "type": "module",
   "scripts": { "test": "node --test" }

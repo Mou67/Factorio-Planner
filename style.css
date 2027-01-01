@@ -190,7 +190,7 @@ dialog input { flex: 1; min-width: 0; font-size: 1.1rem; padding: .2rem .6rem; b
 
 @media (max-width: 800px) {
   :root { font-size: 16px; } /* fingers need larger targets */
-  #lend { display: none; } /* no room beside the zoom buttons; „Ansicht“ still leads to the guide */
+  #lend { display: none; } /* no room beside the zoom buttons; “Look” still leads to the guide */
   .parts li { min-height: 2.4rem; }
   .want { display: none; }
   .target { max-width: calc(100% - 2.6rem); }

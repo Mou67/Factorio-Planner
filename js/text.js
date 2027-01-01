@@ -1,6 +1,6 @@
 export const TEXT = {
   de: {
-    title: 'Factorio-Planer', want: 'Ich will', perMin: 'pro Minute', addTarget: 'Weiteres Produkt', remove: 'Entfernen', change: 'Produkt ändern',
+    title: 'Factorio-Planer: Rechner und Blueprint-Generator', want: 'Ich will', perMin: 'pro Minute', addTarget: 'Weiteres Produkt', remove: 'Entfernen', change: 'Produkt ändern',
     assembler: 'Montage', furnace: 'Ofen', belt: 'Band', oil: 'Öl', oilAdvanced: 'Fortgeschritten', oilBasic: 'Einfach', oilCoal: 'Kohleverflüssigung',
     plates: 'Platten sind schon da', kovarex: 'Kovarex nutzen', language: 'Sprache',
     parts: 'Stückliste', machines: 'Maschinen', perProduct: 'Was sie bauen', exact: n => `genau ${n}`, supplyHint: '⤓ heißt: Das liefere ich an, statt es hier zu bauen.', inputs: 'Das musst du anliefern', extras: 'Bänder, Greifarme, Strom',
@@ -33,7 +33,7 @@ export const TEXT = {
     in: 'Zulauf', out: 'Produkt', hand: 'Von Hand', surplus: 'Überschuss', makesHere: 'baut', carries: 'transportiert',
   },
   en: {
-    title: 'Factorio planner', want: 'I want', perMin: 'per minute', addTarget: 'Add product', remove: 'Remove', change: 'Change product',
+    title: 'Factorio Planner: calculator and blueprint generator', want: 'I want', perMin: 'per minute', addTarget: 'Add product', remove: 'Remove', change: 'Change product',
     assembler: 'Assembler', furnace: 'Furnace', belt: 'Belt', oil: 'Oil', oilAdvanced: 'Advanced', oilBasic: 'Basic', oilCoal: 'Coal liquefaction',
     plates: 'I already have plates', kovarex: 'Use Kovarex', language: 'Language',
     parts: 'Parts list', machines: 'Machines', perProduct: 'What they make', exact: n => `exactly ${n}`, supplyHint: '⤓ means: I supply this instead of building it here.', inputs: 'You supply', extras: 'Belts, inserters, power',

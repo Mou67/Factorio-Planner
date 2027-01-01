@@ -1,55 +1,69 @@
-# Factorio-Planer
+# Factorio Planner
 
-**Zur Seite: https://mou67.github.io/Factorio-Planner/**
+**Open the planner: https://mou67.github.io/Factorio-Planner/**
 
-Webseite für Factorio 2.1 (Grundspiel, ohne Space Age). Produkt und Menge pro Minute wählen, dann zeigt sie:
+A free production calculator and blueprint generator for Factorio 2.1 (base game, without Space Age). Pick a product and the amount per minute. The planner works out the machine ratios and lays out the whole factory as a blueprint you can paste into the game. It runs in the browser, with no install and no account.
 
-- **Stückliste:** alle Maschinen, Bänder, Greifarme, Rohstoffe und der Strombedarf
-- **Bauplan:** 2D-Karte der fertigen Fabrik, als Blueprint ins Spiel kopierbar
-- **Ablauf:** welches Material in welchen Schritt fließt
-- **Tricks:** 40 Anleitungen, 19 davon mit Zeichnung und Blueprint
+![Parts list and factory blueprint for 120 electronic circuits per minute](preview.png)
 
-Deutsch und Englisch, hell und dunkel, auch auf dem Handy. Der Link in der Adresszeile enthält den ganzen Plan und lässt sich teilen.
+## What you get
 
-## Auf GitHub Pages stellen
+- **Parts list:** every machine, belt and inserter, the raw materials and the power demand
+- **Blueprint:** a 2D map of the finished factory, ready to copy into the game
+- **Flow:** which material goes into which step
+- **Tricks:** 40 short guides, 19 of them with a drawing and a blueprint
 
-1. Repository anlegen und alle Dateien nach `main` schieben.
-2. Im Repository **Settings → Pages** öffnen.
-3. Bei **Source** „Deploy from a branch“ wählen, dann `main` und `/ (root)`.
-4. Nach etwa einer Minute steht die Seite unter `https://<name>.github.io/<repository>/`.
+The page is in English and German, light and dark, and works on phones too. The link in the address bar holds the whole plan, so you can share it.
 
-Mit GitHub Pro darf das Repository privat sein. Die Webseite selbst ist trotzdem für jeden mit dem Link offen.
+## How to use it
 
-## Lokal starten
+1. Open the [planner](https://mou67.github.io/Factorio-Planner/) and choose a product and the amount per minute.
+2. Set the belts, assemblers, furnaces and oil processing you have. Press **⤓** next to anything you would rather supply than build.
+3. Click **Copy blueprint**.
+4. In the game, open the blueprint library (B) and choose **Import string**.
 
-Ein Doppelklick auf `index.html` reicht nicht, der Browser braucht einen Webserver:
+## Real game graphics
+
+The Factorio licence forbids passing on the original pictures, so they are not in this repository.
+If you own the game, you can load them from your own game folder, once per browser:
+
+1. Click **Turn on the real game graphics** on the page. The window shows the steps for Windows, Mac and Linux.
+2. In Steam, right-click Factorio, then **Manage → Browse local files**.
+3. On a Mac only: right-click `factorio`, choose **Show Package Contents**, then open `Contents`.
+4. Drag the folder `data` into the window on the page.
+
+**Look** switches back to the drawing. The pictures stay in the browser on this device and are not uploaded.
+
+The browser loads the small icons straight from [wiki.factorio.com](https://wiki.factorio.com). The wiki sees your IP address, as with any visit.
+
+## Run it locally
+
+Double-clicking `index.html` is not enough, the browser needs a web server:
 
 ```
 npx http-server -p 8123
 ```
 
-## Echte Spielgrafik
+Then open http://localhost:8123. Run the tests with `node --test`.
 
-Die Lizenz von Factorio verbietet, die Originalbilder weiterzugeben. Deshalb liegen sie nicht in diesem Repository.
-Wer das Spiel hat, lädt sie einmal pro Browser aus dem eigenen Spielordner:
+## Host your own copy on GitHub Pages
 
-1. Auf der Seite **Echte Spielgrafik einschalten** anklicken. Die Anleitung für Windows, Mac und Linux steht im Fenster.
-2. In Steam: Rechtsklick auf Factorio, **Verwalten → Lokale Dateien durchsuchen**.
-3. Nur auf dem Mac: Rechtsklick auf `factorio`, **Paketinhalt zeigen**, dann `Contents` öffnen.
-4. Den Ordner `data` in das Fenster der Seite ziehen.
+1. Create a repository and push all files to `main`.
+2. Open **Settings → Pages** in the repository.
+3. Under **Source**, choose “Deploy from a branch”, then `main` and `/ (root)`.
+4. After about a minute the page is at `https://<name>.github.io/<repository>/`.
 
-Zurück zur Zeichnung geht es mit **Ansicht**. Die Bilder bleiben im Browser dieses Geräts und werden nicht hochgeladen.
+With GitHub Pro the repository can be private. The page itself is still open to anyone with the link.
+For your own copy, change the `https://mou67.github.io/Factorio-Planner/` addresses in `index.html` to yours.
 
-Die kleinen Symbole lädt der Browser direkt von [wiki.factorio.com](https://wiki.factorio.com). Das Wiki sieht dabei wie bei jedem Besuch die IP-Adresse.
-
-## Daten nach einem Spiel-Update erneuern
+## Update the data after a game update
 
 ```
 factorio --dump-data
-node tools/extract.mjs <Pfad zu data-raw-dump.json> <Pfad zu Factorio/data>
+node tools/extract.mjs <path to data-raw-dump.json> <path to Factorio/data>
 node --test
 ```
 
-`data-raw-dump.json` liegt danach im Ordner `script-output` der Factorio-Nutzerdaten. Das Skript schreibt `data/factorio.json` und `data/sprites.json` (nur Zahlen und Dateinamen).
+The game writes `data-raw-dump.json` to the folder `script-output` in the Factorio user data. The script writes `data/factorio.json` and `data/sprites.json` (numbers and file names only).
 
-Kein offizielles Projekt. Factorio gehört Wube Software.
+Not an official project. Factorio belongs to Wube Software.

@@ -3,7 +3,8 @@ const WIKI = 'https://wiki.factorio.com/images/';
 const cache = new Map();
 
 export const iconUrl = thing => WIKI + encodeURIComponent(thing.icon ?? (thing.en[0].toUpperCase() + thing.en.slice(1)).replaceAll(' ', '_')) + '.png';
-export const initials = name => name.split(/[\s-]+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+// A browser translator may set a language we have no names for, so English is the fallback.
+export const initials = thing => (thing[document.documentElement.lang] ?? thing.en).split(/[\s-]+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
 
 export function icon(thing, label = '') {
   const img = new Image();
@@ -11,7 +12,7 @@ export function icon(thing, label = '') {
   img.addEventListener('error', () => {
     const tile = document.createElement('span');
     tile.className = 'icon letters';
-    tile.textContent = initials(thing.de);
+    tile.textContent = initials(thing);
     if (label) { tile.setAttribute('role', 'img'); tile.setAttribute('aria-label', label); } else tile.setAttribute('aria-hidden', 'true');
     img.replaceWith(tile);
   }, { once: true });
