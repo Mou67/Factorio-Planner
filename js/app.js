@@ -96,9 +96,9 @@ function renderTargets() {
       h('button', { type: 'button', className: 'product', title: t('change'), onclick: () => openCatalog(i) }, icon(data.items[target.id]), h('span', {}, label(target.id))),
       h('input', { type: 'text', inputMode: 'decimal', value: String(target.perMinute).replace('.', state.lang === 'de' ? ',' : '.'), 'aria-label': `${label(target.id)} ${t('perMin')}`,
         oninput: e => { const rate = parseRate(e.target.value, state.lang); e.target.setAttribute('aria-invalid', rate === null); if (rate !== null) { target.perMinute = rate; later(); } } }),
-      h('span', { className: 'unit' }, t('perMin')),
+      h('span', { className: 'unit', 'aria-hidden': 'true' }, '/min'),
       state.targets.length > 1 && button('×', () => { state.targets.splice(i, 1); update(true); }, { className: 'drop', title: t('remove'), ariaLabel: `${t('remove')}: ${label(target.id)}` }))),
-    button(t('addTarget'), () => openCatalog(state.targets.length), { className: 'add' }));
+    button('+', () => openCatalog(state.targets.length), { className: 'add', title: t('addTarget'), ariaLabel: t('addTarget') }));
 }
 
 function renderSettings() {
@@ -116,6 +116,7 @@ function renderSettings() {
     (has('uranium-235') || state.kovarex) && check(t('kovarex'), state.kovarex, on => { state.kovarex = on; }),
     look,
     select(t('language'), 'lang', [['de', 'Deutsch'], ['en', 'English']]),
+    button('◐', toggleTheme, { className: 'theme', title: t('theme'), ariaLabel: t('theme') }),
   ].filter(Boolean));
 }
 
@@ -206,6 +207,12 @@ function setLook(value, ask = true) {
   keepFocus($('settings'), renderSettings);
   if (ask && value === 'game' && !complete()) askForGraphics();
 }
+// setTheme and system live in index.html. The colour of the system is stored as '', so the page keeps following it.
+function toggleTheme() {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  setTheme(next === (system.matches ? 'dark' : 'light') ? '' : next);
+  try { localStorage.setItem('theme', setTheme.choice); } catch { /* lasts until the page is closed */ }
+}
 function askForGraphics() {
   const dialog = $('graphics'), status = h('p', { role: 'status', className: 'message', hidden: true });
   const use = async open => {
@@ -250,7 +257,7 @@ function renderTricks() {
 }
 function still({ id, build, ...trick }) {
   if (!stills.has(id)) {
-    const canvas = h('canvas', { role: 'img', style: `aspect-ratio:${build.width + 1}/${build.height + 1};max-width:${(build.width + 1) * 40}px` }), drawing = createMap(canvas, data, { still: true });
+    const canvas = h('canvas', { role: 'img', style: `aspect-ratio:${build.width + 1}/${build.height + 1};max-width:${(build.width + 1) * 28}px` }), drawing = createMap(canvas, data, { still: true });
     drawing.show(build, { port: () => '', row: () => '' });
     drawing.real(inGameLook());
     stills.set(id, { canvas, map: drawing });

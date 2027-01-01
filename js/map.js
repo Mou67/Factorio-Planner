@@ -71,8 +71,7 @@ export function createMap(canvas, data, { onHover = () => {}, covered = () => ({
     if (ratio && ratio !== (devicePixelRatio || 1) && canvas.getBoundingClientRect().width) { resize(); return; } // moved to another screen
     const d = devicePixelRatio || 1, w = canvas.width / d, h = canvas.height / d, { s } = cam;
     ctx.setTransform(d, 0, 0, d, 0, 0);
-    ctx.fillStyle = real ? '#45443a' : '#1a4d73';
-    ctx.fillRect(0, 0, w, h);
+    ctx.clearRect(0, 0, w, h); // the ground colour comes from the style sheet
     const x0 = Math.floor(-cam.x / s), x1 = Math.ceil((w - cam.x) / s), y0 = Math.floor(-cam.y / s), y1 = Math.ceil((h - cam.y) / s);
     const lines = (every, alpha) => {
       ctx.strokeStyle = `rgba(255,255,255,${alpha})`; ctx.lineWidth = 1; ctx.beginPath();

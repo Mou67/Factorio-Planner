@@ -9,7 +9,7 @@ export const TEXT = {
     mapLabel: 'Bauplan der Fabrik. Ziehen verschiebt, Mausrad zoomt. Alle Zahlen stehen in der Stückliste.',
     copy: 'Blueprint kopieren', copied: 'Blueprint kopiert', save: 'Als Datei speichern', copyFail: 'Kopieren blockiert. Nimm „Als Datei speichern“.',
     howto: 'Im Spiel: Blueprint-Bibliothek (B), dann „Zeichenkette importieren“.',
-    look: 'Ansicht', lookDrawing: 'Zeichnung', lookGame: 'Spielgrafik', graphicsTitle: 'Echte Spielgrafik einschalten', graphicsPick: 'Ordner auswählen', graphicsReading: 'Bilder werden gelesen …',
+    theme: 'Hell oder dunkel', look: 'Ansicht', lookDrawing: 'Zeichnung', lookGame: 'Spielgrafik', graphicsTitle: 'Echte Spielgrafik einschalten', graphicsPick: 'Ordner auswählen', graphicsReading: 'Bilder werden gelesen …',
     graphicsIntro: 'Du brauchst Factorio auf diesem Computer. Ohne das Spiel bleibt die Zeichnung, alles andere geht genauso.',
     graphicsSteps: {
       Windows: ['Rechtsklick in Steam auf Factorio, dann „Verwalten“ und „Lokale Dateien durchsuchen“. Ohne Steam: Öffne den Spielordner, meist `C:\\Program Files\\Factorio`.', 'Zieh den Ordner `data` in dieses Fenster.'],
@@ -42,7 +42,7 @@ export const TEXT = {
     mapLabel: 'Factory blueprint. Drag to move, scroll to zoom. All numbers are in the parts list.',
     copy: 'Copy blueprint', copied: 'Blueprint copied', save: 'Save as file', copyFail: 'Copying is blocked. Use “Save as file”.',
     howto: 'In the game: blueprint library (B), then “Import string”.',
-    look: 'Look', lookDrawing: 'Drawing', lookGame: 'Game graphics', graphicsTitle: 'Turn on the real game graphics', graphicsPick: 'Choose folder', graphicsReading: 'Reading pictures …',
+    theme: 'Light or dark', look: 'Look', lookDrawing: 'Drawing', lookGame: 'Game graphics', graphicsTitle: 'Turn on the real game graphics', graphicsPick: 'Choose folder', graphicsReading: 'Reading pictures …',
     graphicsIntro: 'You need Factorio on this computer. Without the game the drawing stays, everything else works the same.',
     graphicsSteps: {
       Windows: ['Right-click Factorio in Steam, then “Manage” and “Browse local files”. Without Steam: open the game folder, usually `C:\\Program Files\\Factorio`.', 'Drag the folder `data` into this window.'],

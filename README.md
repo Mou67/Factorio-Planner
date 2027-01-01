@@ -9,7 +9,7 @@ Webseite für Factorio 2.1 (Grundspiel, ohne Space Age). Produkt und Menge pro M
 - **Ablauf:** welches Material in welchen Schritt fließt
 - **Tricks:** 40 Anleitungen, 19 davon mit Zeichnung und Blueprint
 
-Deutsch und Englisch, auch auf dem Handy. Der Link in der Adresszeile enthält den ganzen Plan und lässt sich teilen.
+Deutsch und Englisch, hell und dunkel, auch auf dem Handy. Der Link in der Adresszeile enthält den ganzen Plan und lässt sich teilen.
 
 ## Auf GitHub Pages stellen
 
